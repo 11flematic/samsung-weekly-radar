@@ -1,32 +1,32 @@
 {
-  "fecha_actualizacion": "28/11/2026 08:41",
-  "titular_semana": "Filtraciones del Galaxy S27 Ultra y novedades en One UI 9.5 dominan la actualidad de Samsung",
+  "fecha_actualizacion": "28/11/2026 16:36",
+  "titular_semana": "El Galaxy S27 Ultra perfila su cámara y One UI 9.5 anticipa nuevas funciones",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung avanza en el soporte de software desplegando el parche de seguridad de noviembre en los Galaxy Z Fold 6 y Z Flip 6, además de expandir One UI 9.0 a la Galaxy Tab A11+. En el frente de desarrollo, la suite Home Up recibe una actualización relevante para One UI 9.5 con amplio control de personalización estética, mientras que inspecciones de código revelan pruebas de una interfaz estilo 'Dynamic Island' y funciones destinadas a la próxima generación de gama alta.",
+      "resumen": "La actividad de software se intensifica con el avance de One UI 9.5, cuyo módulo Home Up recibe una importante actualización estética mientras los análisis de código de la beta revelan funciones destinadas a la próxima generación. En paralelo, One UI 9.0 se extiende a la Galaxy Tab A11+ y los plegables Z Fold 6 y Flip 6 reciben el parche de seguridad de noviembre.",
       "puntos_clave": [
-        "Home Up se actualiza para One UI 9.5 con personalización de tamaño de iconos, transiciones y desenfoque de carpetas.",
-        "Despliegue del parche de seguridad de noviembre para los Galaxy Z Fold 6 y Flip 6, y expansión de One UI 9.0 en Tab A11+.",
-        "Descubiertas referencias a funciones de interfaz dinámica y características de la serie S27 en el código de One UI 9.5 Beta 1."
+        "Home Up (v18.5.00.30) para One UI 9.5 añade redimensionamiento de iconos, nuevas transiciones y desenfoque en carpetas.",
+        "El código de la Beta 1 de One UI 9.5 descubre funciones no anunciadas vinculadas a la serie Galaxy S27.",
+        "One UI 9.0 llega a más regiones en la Galaxy Tab A11+, mientras el Galaxy S23 FE sigue esperando su actualización mayor tras recibir un parche menor."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Las filtraciones sobre el Galaxy S27 Ultra revelan un rediseño que prescinde del módulo de enfoque láser utilizado desde 2021, apostando por un nuevo sensor principal con rendimiento notablemente superior en foto y vídeo nocturno. Paralelamente, se apunta a la llegada de un formato 'TriFold' en la serie Z Fold 9, una cámara de 50 MP para el futuro Galaxy XCover y avances en memorias V-NAND de más de 500 capas previstas para 2027.",
+      "resumen": "Se filtran detalles de diseño y sensores del Galaxy S27 Ultra, destacando la eliminación del módulo de enfoque láser tras años de uso para dar paso a un sensor principal con mejoras drásticas en fotografía y vídeo nocturno. Por otro lado, toman fuerza los rumores de un modelo TriFold en la serie Fold 9 y se posterga el Galaxy Watch 10.",
       "puntos_clave": [
-        "Galaxy S27 Ultra eliminará el módulo láser de autofoco para dar paso a un sensor principal mejor optimizado para baja luz.",
-        "Filtraciones sugieren que la familia Galaxy Z Fold 9 incluirá un dispositivo con formato plegable triple (TriFold).",
-        "Samsung desarrolla la 11ª generación de memoria V-NAND con más de 500 capas y capacidades de hasta 1.5 Tb."
+        "El Galaxy S27 Ultra prescindirá del sensor láser de autoenfoque y optimizará su módulo principal para captura nocturna.",
+        "Reportes sugieren el desarrollo de un Galaxy Z Fold 9 con formato TriFold y un Galaxy A38 con procesador MediaTek de mayor eficiencia.",
+        "Samsung retrasa el lanzamiento del Galaxy Watch 10 más allá de 2027 para mitigar costes en componentes de memoria."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La comunidad se ha volcado en la temporada de descuentos de Black Friday, celebrando ofertas agresivas en el Galaxy Z Fold 8 y debatiendo el valor de adquirir modelos de generaciones previas frente a los lanzamientos más recientes. Asimismo, causó revuelo un error puntual de precio en Amazon que permitió conseguir el Galaxy S26 Ultra por solo 130 dólares antes de ser cancelado o corregido.",
+      "resumen": "La conversación social estuvo marcada por ofertas agresivas de temporada y un fallo de precio puntual en Amazon. Los usuarios debaten ampliamente la conveniencia de adquirir modelos insignia de generaciones anteriores con descuentos masivos frente a terminales de gama media actuales.",
       "puntos_clave": [
-        "Un fallo de etiquetado en Amazon permitió la compra del Galaxy S26 Ultra por 130 dólares a varios compradores rápidos.",
-        "Fuerte recepción comunitaria ante rebajas de hasta 900 dólares en el Galaxy Z Fold 8 y promociones en el Galaxy Watch 9.",
-        "Debate extendido entre usuarios recomendando la compra de modelos Galaxy anteriores por su óptima relación costo-beneficio."
+        "Un error de precio en Amazon permitió a usuarios comprar el Galaxy S26 Ultra por solo 130 dólares antes de ser corregido.",
+        "Fuerte adopción tardía del Galaxy Z Fold 8 impulsada por descuentos de hasta 900 dólares.",
+        "La comunidad valora cada vez más la compra de flagships de años anteriores frente a gamas de entrada recién lanzadas."
       ]
     }
   ]
