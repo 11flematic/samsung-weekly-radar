@@ -1,35 +1,32 @@
 {
-  "fecha_actualizacion": "29/11/2026 08:42",
-  "titular_semana": "Filtraciones clave del Galaxy S27 Ultra, novedades de One UI 9.5 y ajustes en el roadmap de plegables y wearables",
+  "fecha_actualizacion": "29/11/2026 16:35",
+  "titular_semana": "El ecosistema Galaxy se prepara para el S27 Ultra con mejoras en software y cámara",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung continúa expandiendo One UI 9.0 a tablets de entrada y distribuyendo parches de seguridad a la generación plegable anterior, mientras el análisis de One UI 9.5 Beta 1 anticipa importantes tecnologías de software y renueva herramientas de personalización mediante Good Lock.",
+      "resumen": "Lanzamiento de la versión 18.5.00.30 de Home Up para One UI 9.5 con mayores opciones de personalización, junto con parches de seguridad de noviembre para la serie Z Fold/Flip 6 y despliegue continuo de One UI 9.0 en tablets.",
       "puntos_clave": [
-        "One UI 9.0 amplía su despliegue global alcanzando a la Galaxy Tab A11+.",
-        "El código de One UI 9.5 Beta 1 revela características inéditas orientadas a la próxima generación Galaxy S27.",
-        "Home Up se actualiza (v18.5.00.30) para One UI 9.5 añadiendo ajustes de tamaño de iconos, desenfoque de carpetas y transiciones.",
-        "Galaxy Z Fold 6 y Z Flip 6 reciben el parche de seguridad correspondiente a noviembre de 2026."
+        "Home Up: nuevos iconos, transiciones y desenfoque de carpetas.",
+        "Parches de seguridad noviembre 2026 para Z Fold 6 y Z Flip 6.",
+        "Expansión de One UI 9.0 para la serie Galaxy Tab A11+."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "La serie Galaxy S27 Ultra perfila su diseño final prescindiendo del autoenfoque láser y priorizando mejoras en fotografía nocturna. Paralelamente, surgen indicios sólidos de un futuro modelo TriFold para la gama Z Fold 9 y un retraso estratégico en el lanzamiento del Galaxy Watch 10.",
+      "resumen": "Se consolidan detalles técnicos del Galaxy S27 Ultra: eliminación del sensor láser de enfoque, mejoras en fotografía nocturna y soporte para grabación de vídeo 'Open Gate' en sus cuatro cámaras.",
       "puntos_clave": [
-        "El Galaxy S27 Ultra eliminará el módulo de autoenfoque láser presente desde el S21 Ultra e incorporará mejoras sustanciales en vídeo y foto nocturna.",
-        "La línea Galaxy Z Fold 9 incluiría una variante TriFold según recientes filtraciones de la cadena de suministro.",
-        "Samsung pospondría el debut del Galaxy Watch 10 más allá de 2027 para mitigar costes en el mercado de memorias.",
-        "Galaxy A38 integrará un procesador MediaTek optimizado para maximizar la eficiencia energética."
+        "S27 Ultra elimina el módulo láser de enfoque por primera vez desde 2021.",
+        "Grabación Open Gate confirmada para todas las lentes del S27.",
+        "Posible inclusión de un modelo TriFold en la futura serie Z Fold 9."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "El descontento por problemas de autonomía domina los foros, con fallos severos reportados en el Galaxy Ring y consumo irregular tras actualizaciones en teléfonos Galaxy S23, sumado a quejas sobre la lentitud del soporte técnico posventa.",
+      "resumen": "La actividad en redes se centra en el aprovechamiento de descuentos masivos por Black Friday y la optimización de dispositivos existentes mediante software especializado.",
       "puntos_clave": [
-        "Reportes críticos de batería en el Galaxy Ring, con descargas completas en periodos de apenas tres horas.",
-        "Usuarios de Galaxy S23 señalan un consumo de batería excesivo tras la instalación de One UI 7.",
-        "Reclamaciones hacia el servicio técnico oficial por plazos de reparación de dos semanas sin dispositivo de sustitución.",
-        "Intercambio recurrente de flujos de trabajo eficientes mediante la herramienta Modos y Rutinas."
+        "Ofertas agresivas en Galaxy Z Fold 8 y S26 Ultra durante Black Friday.",
+        "Debate sobre la longevidad de modelos previos frente a nuevos lanzamientos.",
+        "Alta expectación por el rendimiento de nuevos emuladores en Android 2026."
       ]
     }
   ]
