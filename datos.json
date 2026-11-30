@@ -1,32 +1,32 @@
 {
-  "fecha_actualizacion": "30/11/2026 09:20",
-  "titular_semana": "El ecosistema Galaxy acelera hacia el S27 con mejoras en cámara e IA, mientras ajusta su estrategia de lanzamientos futuros.",
+  "fecha_actualizacion": "30/11/2026 16:52",
+  "titular_semana": "Evolución en One UI 9.5, filtraciones del Galaxy S27 Ultra y cambios en el soporte postventa",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung mantiene su enfoque en la optimización de software mediante el despliegue de parches de seguridad y la exploración de nuevas funciones de IA para la capa de personalización.",
+      "resumen": "La actualización a One UI 9.0 continúa expandiéndose en tablets (Tab S9 y S10 Lite), mientras que la versión 9.5 introduce mejoras significativas en la personalización a través de Good Lock.",
       "puntos_clave": [
-        "Lanzado el parche de seguridad de noviembre 2026 para Galaxy Z Flip 6 y Z Fold 6.",
-        "Good Lock prepara una integración profunda con IA, iniciando con el panel de ajustes rápidos.",
-        "Se descarta un cambio de nombre inminente de One UI a Galaxy OS."
+        "Home Up (v18.5.0.30) permite mayor control en iconos, transiciones y desenfoque de carpetas.",
+        "Integración de agentes de IA en Good Lock para automatizar la personalización del sistema.",
+        "Despliegue global de One UI 9.0 en la serie Galaxy Tab S9 y Tab S10 Lite."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Se perfilan las características clave de la serie Galaxy S27, destacando cambios en el sistema óptico y el diseño de la línea premium.",
+      "resumen": "Surgen detalles técnicos del Galaxy S27 Ultra, confirmando cambios en su configuración fotográfica y diseño, además de rumores sobre nuevos robots de servicio para CES 2027.",
       "puntos_clave": [
-        "S27 Ultra elimina el módulo de láser autofocus, apostando por nuevas tecnologías de enfoque.",
-        "Confirmado el uso de sensor de 16MP para selfies y la función 'Open Gate' para grabación de video en modelos Pro y Ultra.",
-        "La serie Galaxy Z Fold 9 podría incorporar un modelo TriFold; el lanzamiento del Galaxy Watch 10 se pospone para 2028."
+        "S27 Ultra prescindirá del módulo de enfoque láser; se confirma grabación Open Gate en las cuatro cámaras.",
+        "Cambio de diseño en la parte trasera del S27 Ultra: sensores a la derecha ligeramente empotrados.",
+        "Samsung prepara el anuncio de robots de nueva generación (HE y HR) para CES 2027."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios reportan preocupación por problemas de rendimiento post-actualización y solicitan nuevas capacidades de carga, mientras aprovechan ofertas de fin de año.",
+      "resumen": "La comunidad muestra preocupación por el encarecimiento de servicios oficiales y evalúa el valor de las ofertas actuales en hardware de generaciones anteriores.",
       "puntos_clave": [
-        "Quejas persistentes sobre drenaje de batería tras la actualización a One UI 7 en modelos S23.",
-        "Fuerte demanda en comunidades para incluir 'Bypass Charging' (carga directa a placa) en toda la gama flagship.",
-        "Samsung finaliza los reemplazos gratuitos de protectores de pantalla para sus modelos plegables en EE. UU."
+        "Malestar por el fin de las sustituciones gratuitas de protectores de pantalla en dispositivos plegables.",
+        "Alta actividad en el mercado de segunda mano, priorizando modelos anteriores por su mejor relación calidad-precio.",
+        "Atención centrada en descuentos agresivos de Black Friday para la línea Z Fold 8."
       ]
     }
   ]
