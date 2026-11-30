@@ -1,32 +1,32 @@
 {
-  "fecha_actualizacion": "29/11/2026 16:35",
-  "titular_semana": "El ecosistema Galaxy se prepara para el S27 Ultra con mejoras en software y cámara",
+  "fecha_actualizacion": "30/11/2026 00:44",
+  "titular_semana": "Filtraciones clave del Galaxy S27 Ultra en One UI 9.5 y ajustes estratégicos en el catálogo plegable y wearables",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Lanzamiento de la versión 18.5.00.30 de Home Up para One UI 9.5 con mayores opciones de personalización, junto con parches de seguridad de noviembre para la serie Z Fold/Flip 6 y despliegue continuo de One UI 9.0 en tablets.",
+      "resumen": "El ecosistema de software avanza con la distribución del parche de seguridad de noviembre en la serie Galaxy Z6 y la expansión global de One UI 9.0 para tablets de gama de entrada. Al mismo tiempo, los análisis de código de la Beta 1 de One UI 9.5 y la nueva versión del módulo Home Up anticipan un salto cualitativo en personalización visual y arquitectura de cámara.",
       "puntos_clave": [
-        "Home Up: nuevos iconos, transiciones y desenfoque de carpetas.",
-        "Parches de seguridad noviembre 2026 para Z Fold 6 y Z Flip 6.",
-        "Expansión de One UI 9.0 para la serie Galaxy Tab A11+."
+        "Home Up (v18.5.00.30) para One UI 9.5 añade control de desenfoque de carpetas, ajuste de tamaño de iconos y nuevas transiciones de pantalla.",
+        "El código de cámara de One UI 9.5 confirma el desarrollo del formato de grabación 'Open Gate' en todas las lentes y soporte para un sensor frontal de 16MP.",
+        "Despliegue del parche de noviembre para Z Fold 6 y Z Flip 6, mientras One UI 9.0 continúa su despliegue internacional en la Galaxy Tab A11+."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Se consolidan detalles técnicos del Galaxy S27 Ultra: eliminación del sensor láser de enfoque, mejoras en fotografía nocturna y soporte para grabación de vídeo 'Open Gate' en sus cuatro cámaras.",
+      "resumen": "Informes técnicos revelan cambios drásticos de diseño y componentes en los próximos buques insignia: el Galaxy S27 Ultra prescindirá del módulo de autofoco láser por primera vez desde el S21 Ultra, compensándolo con un sensor principal de alto rendimiento nocturno. En la hoja de ruta a medio plazo, emergen indicios de un plegable TriFold y ajustes en el calendario de smartwatches.",
       "puntos_clave": [
-        "S27 Ultra elimina el módulo láser de enfoque por primera vez desde 2021.",
-        "Grabación Open Gate confirmada para todas las lentes del S27.",
-        "Posible inclusión de un modelo TriFold en la futura serie Z Fold 9."
+        "Galaxy S27 Ultra eliminará el módulo de autofoco láser e integrará un sensor principal con mejoras drásticas en fotografía y vídeo nocturno.",
+        "La línea Galaxy Z Fold 9 incorporaría una variante con diseño 'TriFold' (plegado triple).",
+        "Reportes apuntan a que el Galaxy Watch 10 retrasará su lanzamiento programado para 2027 debido a contención de costes de memoria."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La actividad en redes se centra en el aprovechamiento de descuentos masivos por Black Friday y la optimización de dispositivos existentes mediante software especializado.",
+      "resumen": "Los usuarios en Reddit y X centran sus debates en el rendimiento energético tras las actualizaciones y la atención postventa. Destacan las dudas recurrentes sobre el impacto de la carga rápida en la degradación de celdas, así como un balance agridulce respecto a la durabilidad y relación calidad-precio de los terminales plegables tras meses de uso continuo.",
       "puntos_clave": [
-        "Ofertas agresivas en Galaxy Z Fold 8 y S26 Ultra durante Black Friday.",
-        "Debate sobre la longevidad de modelos previos frente a nuevos lanzamientos.",
-        "Alta expectación por el rendimiento de nuevos emuladores en Android 2026."
+        "Quejas por drenaje acelerado de batería en la serie Galaxy S23 tras actualizar de versión de sistema.",
+        "Críticas al servicio técnico oficial por tiempos de reparación prolongados (hasta dos semanas sin dispositivo de reemplazo).",
+        "Debate activo sobre el valor a largo plazo de los plegables frente a la resistencia y precio de gamas Galaxy más tradicionales."
       ]
     }
   ]
