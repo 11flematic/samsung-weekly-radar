@@ -1,32 +1,32 @@
 {
-  "fecha_actualizacion": "30/11/2026 00:44",
-  "titular_semana": "Filtraciones clave del Galaxy S27 Ultra en One UI 9.5 y ajustes estratégicos en el catálogo plegable y wearables",
+  "fecha_actualizacion": "30/11/2026 09:20",
+  "titular_semana": "El ecosistema Galaxy acelera hacia el S27 con mejoras en cámara e IA, mientras ajusta su estrategia de lanzamientos futuros.",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "El ecosistema de software avanza con la distribución del parche de seguridad de noviembre en la serie Galaxy Z6 y la expansión global de One UI 9.0 para tablets de gama de entrada. Al mismo tiempo, los análisis de código de la Beta 1 de One UI 9.5 y la nueva versión del módulo Home Up anticipan un salto cualitativo en personalización visual y arquitectura de cámara.",
+      "resumen": "Samsung mantiene su enfoque en la optimización de software mediante el despliegue de parches de seguridad y la exploración de nuevas funciones de IA para la capa de personalización.",
       "puntos_clave": [
-        "Home Up (v18.5.00.30) para One UI 9.5 añade control de desenfoque de carpetas, ajuste de tamaño de iconos y nuevas transiciones de pantalla.",
-        "El código de cámara de One UI 9.5 confirma el desarrollo del formato de grabación 'Open Gate' en todas las lentes y soporte para un sensor frontal de 16MP.",
-        "Despliegue del parche de noviembre para Z Fold 6 y Z Flip 6, mientras One UI 9.0 continúa su despliegue internacional en la Galaxy Tab A11+."
+        "Lanzado el parche de seguridad de noviembre 2026 para Galaxy Z Flip 6 y Z Fold 6.",
+        "Good Lock prepara una integración profunda con IA, iniciando con el panel de ajustes rápidos.",
+        "Se descarta un cambio de nombre inminente de One UI a Galaxy OS."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Informes técnicos revelan cambios drásticos de diseño y componentes en los próximos buques insignia: el Galaxy S27 Ultra prescindirá del módulo de autofoco láser por primera vez desde el S21 Ultra, compensándolo con un sensor principal de alto rendimiento nocturno. En la hoja de ruta a medio plazo, emergen indicios de un plegable TriFold y ajustes en el calendario de smartwatches.",
+      "resumen": "Se perfilan las características clave de la serie Galaxy S27, destacando cambios en el sistema óptico y el diseño de la línea premium.",
       "puntos_clave": [
-        "Galaxy S27 Ultra eliminará el módulo de autofoco láser e integrará un sensor principal con mejoras drásticas en fotografía y vídeo nocturno.",
-        "La línea Galaxy Z Fold 9 incorporaría una variante con diseño 'TriFold' (plegado triple).",
-        "Reportes apuntan a que el Galaxy Watch 10 retrasará su lanzamiento programado para 2027 debido a contención de costes de memoria."
+        "S27 Ultra elimina el módulo de láser autofocus, apostando por nuevas tecnologías de enfoque.",
+        "Confirmado el uso de sensor de 16MP para selfies y la función 'Open Gate' para grabación de video en modelos Pro y Ultra.",
+        "La serie Galaxy Z Fold 9 podría incorporar un modelo TriFold; el lanzamiento del Galaxy Watch 10 se pospone para 2028."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios en Reddit y X centran sus debates en el rendimiento energético tras las actualizaciones y la atención postventa. Destacan las dudas recurrentes sobre el impacto de la carga rápida en la degradación de celdas, así como un balance agridulce respecto a la durabilidad y relación calidad-precio de los terminales plegables tras meses de uso continuo.",
+      "resumen": "Los usuarios reportan preocupación por problemas de rendimiento post-actualización y solicitan nuevas capacidades de carga, mientras aprovechan ofertas de fin de año.",
       "puntos_clave": [
-        "Quejas por drenaje acelerado de batería en la serie Galaxy S23 tras actualizar de versión de sistema.",
-        "Críticas al servicio técnico oficial por tiempos de reparación prolongados (hasta dos semanas sin dispositivo de reemplazo).",
-        "Debate activo sobre el valor a largo plazo de los plegables frente a la resistencia y precio de gamas Galaxy más tradicionales."
+        "Quejas persistentes sobre drenaje de batería tras la actualización a One UI 7 en modelos S23.",
+        "Fuerte demanda en comunidades para incluir 'Bypass Charging' (carga directa a placa) en toda la gama flagship.",
+        "Samsung finaliza los reemplazos gratuitos de protectores de pantalla para sus modelos plegables en EE. UU."
       ]
     }
   ]
