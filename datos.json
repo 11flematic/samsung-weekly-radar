@@ -1,32 +1,35 @@
 {
-  "fecha_actualizacion": "01/12/2026 01:07",
-  "titular_semana": "Avance de One UI 9.5 y filtraciones clave de la serie Galaxy S27",
+  "fecha_actualizacion": "01/12/2026 10:26",
+  "titular_semana": "Avances en la serie S27 y despliegue de One UI 9.5 marcan la agenda de Samsung",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung continúa el despliegue de One UI 9.0 en dispositivos de gama media y tablets, mientras se prepara el terreno para One UI 9.5 con mejoras en personalización y funciones de IA.",
+      "resumen": "Samsung continúa el despliegue de One UI 9.0 en dispositivos de gama media y tablets, mientras se prepara el terreno para la versión 9.5, centrada en personalización mediante IA y mejoras fotográficas.",
       "puntos_clave": [
-        "Despliegue de One UI 9.0 en Galaxy A25, Tab S9 y Tab S9 FE.",
-        "Actualización Home Up (18.5.00.30) para One UI 9.5 con nuevas opciones de iconos y transiciones.",
-        "Integración de agentes de IA en Good Lock para personalización del sistema."
+        "Despliegue de One UI 9.0 en Galaxy A25 y Galaxy Tab S9 FE.",
+        "Parche de seguridad de noviembre 2026 para Galaxy A35.",
+        "Actualización de Home Up (v18.5.00.30) con nuevos efectos y personalización.",
+        "Integración de agentes de IA en Good Lock mediante QuickStar."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Los detalles sobre el Galaxy S27 Ultra confirman cambios estéticos y técnicos, mientras Samsung diversifica su catálogo de computación y robótica.",
+      "resumen": "La serie Galaxy S27 apunta a cambios drásticos en el módulo fotográfico, eliminando el sensor de enfoque láser tras años de uso, y apostando por una nueva configuración de grabación Open Gate en todos sus sensores.",
       "puntos_clave": [
-        "El Galaxy S27 Ultra prescindirá del módulo de enfoque láser por primera vez desde 2021.",
-        "Rumores sobre cámara frontal de 16MP y nuevo diseño modular en la protuberancia de cámaras del S27 Ultra/Pro.",
-        "Anuncio confirmado de robots humanoides de Samsung para el CES 2027."
+        "S27 Ultra prescindirá del módulo de enfoque láser; diseño con cámaras enrasadas.",
+        "S27 Pro/Ultra incluirán cámara frontal de 16MP con soporte para grabación Open Gate.",
+        "Confirmación de que el Galaxy Z Fold 9 podría incluir un modelo TriFold.",
+        "La serie Galaxy Fit 4 contará con una batería de mayor capacidad que su predecesora."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La comunidad muestra preocupación por recortes en servicios postventa y optimización de carga, a la vez que aprovecha las ofertas de temporada.",
+      "resumen": "Los usuarios reportan problemas de rendimiento tras las actualizaciones recientes, destacando drenaje de batería y errores en accesorios específicos, mientras se debate la política de servicios de la marca.",
       "puntos_clave": [
-        "Descontento por la eliminación de reemplazos gratuitos de protectores de pantalla para plegables.",
-        "Solicitud masiva en Reddit para implementar carga bypass universal en dispositivos insignia.",
-        "Alta actividad comercial impulsada por descuentos de Black Friday/Cyber Monday en series Z Fold 8 y Galaxy Watch."
+        "Quejas de drenaje rápido de batería en S23 tras actualizar a One UI 7.",
+        "Reportes de fallos críticos en la batería del Galaxy Ring (descarga total en 3 horas).",
+        "Malestar por la eliminación del servicio de reemplazo gratuito de protectores de pantalla en plegables.",
+        "Opiniones mixtas sobre la longevidad y experiencia de uso del Galaxy Z Flip7."
       ]
     }
   ]
