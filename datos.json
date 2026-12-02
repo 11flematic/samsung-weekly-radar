@@ -1,31 +1,34 @@
 {
-  "fecha_actualizacion": "01/12/2026 17:42",
-  "titular_semana": "Filtraciones clave del Galaxy S27, salto de IA en One UI 9.5 y cambios en el soporte de plegables",
+  "fecha_actualizacion": "02/12/2026 01:33",
+  "titular_semana": "El ecosistema Samsung se prepara para el 2027: robots humanoides, cambios drásticos en el diseño del S27 Ultra y mejoras profundas en IA para One UI.",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "El análisis de versiones preliminares de One UI 9.5 desvela la integración de agentes de IA en la suite Good Lock y mejoras sustanciales en personalización de interfaz, además de revelarse el nuevo sistema Fluid AI.",
+      "resumen": "Se han detectado indicios clave en el APK de cámara de One UI 9.5 y Good Lock que apuntan a una integración total de la IA.",
       "puntos_clave": [
-        "Good Lock (QuickStar) integrará agentes de IA para automatizar la personalización del sistema en One UI 9.5.",
-        "Home Up v18.5.00.30 añade control del tamaño de iconos, nuevas transiciones de página y desenfoque avanzado en carpetas.",
-        "Se revela el video oficial de 'Fluid AI Design System', galardonado en los premios Red Dot."
+        "Desarrollo de agentes de IA integrados en el ecosistema Good Lock.",
+        "Soporte confirmado para 'Open Gate' (grabación simultánea) en las cuatro cámaras del Galaxy S27.",
+        "Evidencia técnica de una cámara frontal de 16MP para la serie S27 Pro/Ultra."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Nuevos esquemas confirman cambios estéticos y de sensores en los Galaxy S27, mientras toman fuerza la llegada de un modelo TriFold y la robótica para 2027.",
+      "resumen": "La serie Galaxy S27 Ultra protagoniza las filtraciones con cambios de diseño y componentes, mientras Samsung diversifica su hardware.",
       "puntos_clave": [
-        "El Galaxy S27 Ultra eliminará el enfoque láser utilizado desde el S21 Ultra y rediseñará su módulo: solo sobresalen las dos cámaras principales.",
-        "El APK de cámara de One UI 9.5 apunta a una cámara frontal de 16 MP con soporte Open Gate para los Galaxy S27 Pro y Ultra.",
-        "Primeros reportes señalan un modelo TriFold en la línea Galaxy Z Fold 9 y un robot humanoide propio programado para CES 2027."
+        "El Galaxy S27 Ultra eliminará el módulo de enfoque láser tras 6 años de uso.",
+        "Nuevo diseño de cámaras: solo los sensores principales sobresaldrán, con teleobjetivo y flash integrados en una sección rebajada.",
+        "Samsung presentará su primer robot humanoide propio en el CES 2027.",
+        "Galaxy Fit 4 incluirá una mejora significativa en la capacidad de su batería."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Reacción negativa generalizada ante las nuevas tarifas de servicio para plegables, mientras se consolida la preferencia por adquirir generaciones previas a precio rebajado.",
+      "resumen": "Los usuarios expresan frustración por políticas de soporte postventa y bugs tras actualizaciones, a pesar del éxito de las promociones de Black Friday.",
       "puntos_clave": [
-        "Descontento por el fin de los reemplazos gratuitos del protector de pantalla en plegables y la duplicación de su coste de reparación.",
-        "La comunidad destaca la conveniencia de adquirir el Galaxy Z Fold 8 y Tab S11 mediante agresivas ofertas antes que esperar a la próxima generación."
+        "Quejas generalizadas por el fin del reemplazo gratuito de protectores de pantalla en plegables y el aumento de costes.",
+        "Reportes de drenaje excesivo de batería en el S23 tras actualizar a One UI 7.",
+        "Recepción mixta sobre la longevidad del Galaxy Z Flip 7 tras un mes de uso.",
+        "Alta actividad en torno a ofertas agresivas de Black Friday para modelos vigentes (Z Fold 8 y Tab S11)."
       ]
     }
   ]
