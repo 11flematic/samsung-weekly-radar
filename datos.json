@@ -1,33 +1,35 @@
 {
-  "fecha_actualizacion": "03/12/2026 01:53",
-  "titular_semana": "Avances en One UI 9.5 y filtraciones del diseño de los Galaxy S27 marcan la agenda",
+  "fecha_actualizacion": "03/12/2026 10:32",
+  "titular_semana": "Avances en software One UI 9.5 y filtraciones del diseño del Galaxy S27 Ultra",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung avanza en el despliegue de One UI 9.5 mediante la segunda beta, la cual integra nuevas funciones de personalización impulsadas por IA en Good Lock y consolida el desarrollo futuro de One UI 10.",
+      "resumen": "Samsung continúa el despliegue de la beta de One UI 9.5 con correcciones críticas y mejoras en la cámara, mientras se confirma que el desarrollo de One UI 10 ya está en curso.",
       "puntos_clave": [
-        "Lanzamiento de la segunda beta de One UI 9.5 con correcciones de errores.",
-        "Integración de agentes de IA en Good Lock (QuickStar 12.0) para personalización del sistema.",
-        "Confirmación de que One UI 10 está en desarrollo, desmintiendo rumores sobre un cambio de nombre a 'Galaxy OS'."
+        "Lanzamiento de la segunda beta de One UI 9.5 con optimizaciones de cámara.",
+        "Implementación de '3x in-sensor crop zoom' vía Camera Assistant.",
+        "Integración de agentes de IA en Good Lock para personalización del sistema.",
+        "Despliegue inicial de One UI 9 (Android 17) en modelos Galaxy A25 5G bloqueados por operadoras."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Se intensifican los detalles sobre el Galaxy S27 Ultra y el futuro de los plegables, destacando cambios en el módulo de cámaras y la estrategia de materiales.",
+      "resumen": "Los detalles sobre la serie S27 ganan protagonismo, destacando cambios estéticos y de sensores, junto con la expansión de la familia de plegables.",
       "puntos_clave": [
-        "El S27 Ultra eliminará el módulo de enfoque láser; el diseño mostrará cámaras integradas con el sensor telefoto y flash ligeramente empotrados.",
-        "Potencial inclusión de una cámara frontal de 16MP con soporte para grabación 'Open Gate'.",
-        "Rumores sobre un nuevo modelo 'TriFold' en la futura línea Galaxy Z Fold 9.",
-        "Samsung finalizó el programa de reemplazo gratuito de protectores de pantalla para plegables, duplicando su precio."
+        "S27 Ultra prescindirá del módulo de enfoque láser por primera vez desde 2021.",
+        "Revelación de detalles sobre el diseño de las cámaras traseras del S27 Ultra (cámaras parcialmente empotradas).",
+        "Posible inclusión de una cámara frontal de 16MP en los modelos Pro y Ultra.",
+        "Rumores sobre un nuevo modelo 'TriFold' para la línea Galaxy Z Fold 9."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios debaten intensamente sobre el diseño estético de la serie S27, mientras las ofertas comerciales de Black Friday mantienen el interés en el Z Fold 8 y la serie Tab S11.",
+      "resumen": "Los usuarios muestran preocupación por la durabilidad postventa y problemas de rendimiento, mientras debaten sobre la estética de los futuros lanzamientos.",
       "puntos_clave": [
-        "Rechazo en redes sociales hacia las filtraciones de diseño del S27 Ultra por considerarse una regresión estética.",
-        "Fuerte demanda de ofertas en el Galaxy Z Fold 8 (hasta $900 de descuento) y Galaxy Tab S11.",
-        "Persiste la percepción de que los modelos anteriores de Galaxy ofrecen un mejor valor de mercado que los actuales lanzamientos premium."
+        "Malestar por la eliminación de reemplazos gratuitos de protectores de pantalla en plegables.",
+        "Reportes de drenaje de batería inusual en modelos S23 tras actualizar a One UI 7.",
+        "Críticas intensas en redes sociales sobre el cambio de diseño estético del futuro S27 Ultra.",
+        "Debates sobre la fiabilidad de las reparaciones oficiales de Samsung tras esperas prolongadas."
       ]
     }
   ]
