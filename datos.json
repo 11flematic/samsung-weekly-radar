@@ -1,35 +1,32 @@
 {
-  "fecha_actualizacion": "03/12/2026 10:32",
-  "titular_semana": "Avances en software One UI 9.5 y filtraciones del diseño del Galaxy S27 Ultra",
+  "fecha_actualizacion": "04/12/2026 08:57",
+  "titular_semana": "Filtraciones clave del Galaxy S27 y novedades de One UI 9.5 marcan la agenda de Samsung",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung continúa el despliegue de la beta de One UI 9.5 con correcciones críticas y mejoras en la cámara, mientras se confirma que el desarrollo de One UI 10 ya está en curso.",
+      "resumen": "El despliegue de la segunda beta de One UI 9.5 ha dejado al descubierto importantes planes de software. El análisis interno del sistema revela la integración de agentes de IA en Good Lock para automatizar la personalización estética, nuevas opciones de zoom 3x mediante recorte de sensor vía Camera Assistant y las primeras muestras oficiales del lenguaje visual Fluid AI.",
       "puntos_clave": [
-        "Lanzamiento de la segunda beta de One UI 9.5 con optimizaciones de cámara.",
-        "Implementación de '3x in-sensor crop zoom' vía Camera Assistant.",
-        "Integración de agentes de IA en Good Lock para personalización del sistema.",
-        "Despliegue inicial de One UI 9 (Android 17) en modelos Galaxy A25 5G bloqueados por operadoras."
+        "One UI 9.5 Beta 2 introduce correcciones y soporte de recorte 3x en sensor desde la cámara principal.",
+        "Descubiertos agentes de IA en QuickStar (Good Lock) para gestionar ajustes y diseño del sistema.",
+        "Aparición del vídeo conceptual oficial del sistema de diseño Fluid AI de Samsung."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Los detalles sobre la serie S27 ganan protagonismo, destacando cambios estéticos y de sensores, junto con la expansión de la familia de plegables.",
+      "resumen": "La futura familia Galaxy S27 apunta a un lanzamiento anticipado en enero con cambios sustanciales en su diseño y prestaciones. Destaca la retirada del enfoque láser en el Ultra tras cinco generaciones, la llegada de una pantalla de privacidad exclusiva para el modelo tope de gama y precios que acercan el modelo Pro a la gama más alta.",
       "puntos_clave": [
-        "S27 Ultra prescindirá del módulo de enfoque láser por primera vez desde 2021.",
-        "Revelación de detalles sobre el diseño de las cámaras traseras del S27 Ultra (cámaras parcialmente empotradas).",
-        "Posible inclusión de una cámara frontal de 16MP en los modelos Pro y Ultra.",
-        "Rumores sobre un nuevo modelo 'TriFold' para la línea Galaxy Z Fold 9."
+        "El Galaxy S27 Ultra prescindirá del sensor láser de autoenfoque e incorporará pantalla de privacidad avanzada.",
+        "El código de cámara de One UI 9.5 apunta a nuevos sensores frontales de 16 MP para los modelos Pro y Ultra.",
+        "Precios filtrados sitúan al Galaxy S27 Pro en una franja muy próxima a la tarifa del Ultra."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios muestran preocupación por la durabilidad postventa y problemas de rendimiento, mientras debaten sobre la estética de los futuros lanzamientos.",
+      "resumen": "La decisión de Samsung de suprimir los reemplazos gratuitos del protector de pantalla en terminales plegables y duplicar su coste oficial ha provocado un fuerte rechazo en la comunidad. Paralelamente, los usuarios siguen debatiendo sobre caídas drásticas de autonomía en la serie Galaxy S23 tras pasar a One UI 7 y demoras en el soporte técnico.",
       "puntos_clave": [
-        "Malestar por la eliminación de reemplazos gratuitos de protectores de pantalla en plegables.",
-        "Reportes de drenaje de batería inusual en modelos S23 tras actualizar a One UI 7.",
-        "Críticas intensas en redes sociales sobre el cambio de diseño estético del futuro S27 Ultra.",
-        "Debates sobre la fiabilidad de las reparaciones oficiales de Samsung tras esperas prolongadas."
+        "Fuerte malestar por el fin del reemplazo gratuito de protectores para dispositivos Galaxy Fold y Flip.",
+        "Múltiples reportes de drenaje severo de batería en el Galaxy S23 tras la última actualización a One UI 7.",
+        "Críticas recurrentes al servicio técnico oficial por tiempos de espera de hasta dos semanas sin terminal de sustitución."
       ]
     }
   ]
