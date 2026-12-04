@@ -1,32 +1,33 @@
 {
-  "fecha_actualizacion": "04/12/2026 08:57",
-  "titular_semana": "Filtraciones clave del Galaxy S27 y novedades de One UI 9.5 marcan la agenda de Samsung",
+  "fecha_actualizacion": "04/12/2026 16:50",
+  "titular_semana": "Evolución en la serie S27: filtraciones de diseño, hardware y ajustes en el software One UI 9.5",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "El despliegue de la segunda beta de One UI 9.5 ha dejado al descubierto importantes planes de software. El análisis interno del sistema revela la integración de agentes de IA en Good Lock para automatizar la personalización estética, nuevas opciones de zoom 3x mediante recorte de sensor vía Camera Assistant y las primeras muestras oficiales del lenguaje visual Fluid AI.",
+      "resumen": "Samsung avanza en el desarrollo de la beta de One UI 9.5, la cual integra nuevas funciones de fotografía y optimizaciones de rendimiento.",
       "puntos_clave": [
-        "One UI 9.5 Beta 2 introduce correcciones y soporte de recorte 3x en sensor desde la cámara principal.",
-        "Descubiertos agentes de IA en QuickStar (Good Lock) para gestionar ajustes y diseño del sistema.",
-        "Aparición del vídeo conceptual oficial del sistema de diseño Fluid AI de Samsung."
+        "Nueva función de 'in-sensor crop zoom' 3x integrada en Camera Assistant",
+        "Hallazgos en el código sugieren soporte para cámara frontal de 16MP en los modelos Pro y Ultra",
+        "Segunda beta enfocada en corrección de errores tras reportes de consumo excesivo de batería"
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "La futura familia Galaxy S27 apunta a un lanzamiento anticipado en enero con cambios sustanciales en su diseño y prestaciones. Destaca la retirada del enfoque láser en el Ultra tras cinco generaciones, la llegada de una pantalla de privacidad exclusiva para el modelo tope de gama y precios que acercan el modelo Pro a la gama más alta.",
+      "resumen": "Los detalles sobre el Galaxy S27 Ultra confirman cambios importantes en su arquitectura, incluyendo la eliminación del sensor láser de autoenfoque.",
       "puntos_clave": [
-        "El Galaxy S27 Ultra prescindirá del sensor láser de autoenfoque e incorporará pantalla de privacidad avanzada.",
-        "El código de cámara de One UI 9.5 apunta a nuevos sensores frontales de 16 MP para los modelos Pro y Ultra.",
-        "Precios filtrados sitúan al Galaxy S27 Pro en una franja muy próxima a la tarifa del Ultra."
+        "S27 Ultra prescindirá del módulo láser de enfoque tras cinco años de uso",
+        "Confirmado el uso de memoria LPDDR6 para el modelo Ultra",
+        "Detalle estético: las cámaras secundarias y el flash irán ligeramente integrados/recesados en el cuerpo",
+        "Galaxy A18 5G en fase de filtración con colores estándar"
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La decisión de Samsung de suprimir los reemplazos gratuitos del protector de pantalla en terminales plegables y duplicar su coste oficial ha provocado un fuerte rechazo en la comunidad. Paralelamente, los usuarios siguen debatiendo sobre caídas drásticas de autonomía en la serie Galaxy S23 tras pasar a One UI 7 y demoras en el soporte técnico.",
+      "resumen": "Los usuarios expresan preocupación por los cambios en las políticas de soporte y frustraciones sobre la durabilidad estética de los plegables.",
       "puntos_clave": [
-        "Fuerte malestar por el fin del reemplazo gratuito de protectores para dispositivos Galaxy Fold y Flip.",
-        "Múltiples reportes de drenaje severo de batería en el Galaxy S23 tras la última actualización a One UI 7.",
-        "Críticas recurrentes al servicio técnico oficial por tiempos de espera de hasta dos semanas sin terminal de sustitución."
+        "Descontento general tras la eliminación del servicio de reemplazo gratuito de protectores de pantalla",
+        "Debate encendido sobre el diseño estético de la serie S27",
+        "Reportes recurrentes sobre tiempos de espera excesivos en servicios técnicos oficiales"
       ]
     }
   ]
