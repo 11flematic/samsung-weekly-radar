@@ -1,33 +1,32 @@
 {
-  "fecha_actualizacion": "04/12/2026 16:50",
-  "titular_semana": "Evolución en la serie S27: filtraciones de diseño, hardware y ajustes en el software One UI 9.5",
+  "fecha_actualizacion": "05/12/2026 00:56",
+  "titular_semana": "Filtraciones del Galaxy S27, novedades en One UI 9.5 Beta 2 y cambios polémicos en el soporte de plegables",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung avanza en el desarrollo de la beta de One UI 9.5, la cual integra nuevas funciones de fotografía y optimizaciones de rendimiento.",
+      "resumen": "Samsung avanza en el despliegue de One UI 9.5 Beta 2 con mejoras de estabilidad y funciones de cámara descubiertas en su código, mientras el análisis interno del sistema desmiente un supuesto cambio de nombre a Galaxy OS al confirmar referencias directas a One UI 10.",
       "puntos_clave": [
-        "Nueva función de 'in-sensor crop zoom' 3x integrada en Camera Assistant",
-        "Hallazgos en el código sugieren soporte para cámara frontal de 16MP en los modelos Pro y Ultra",
-        "Segunda beta enfocada en corrección de errores tras reportes de consumo excesivo de batería"
+        "El código de One UI 9.5 Beta 2 revela soporte para zoom 3x por recorte en sensor mediante Camera Assistant y grabación de vídeo Open Gate en todas las cámaras.",
+        "Análisis de componentes del sistema confirma el desarrollo formal de One UI 10, descartando el supuesto rebranding a Galaxy OS.",
+        "Se revela el vídeo conceptual del nuevo sistema de diseño 'Fluid AI' galardonado en los premios Red Dot Design."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Los detalles sobre el Galaxy S27 Ultra confirman cambios importantes en su arquitectura, incluyendo la eliminación del sensor láser de autoenfoque.",
+      "resumen": "La serie Galaxy S27 centra las filtraciones con detalles sobre incrementos de precio, mejoras de pantalla exclusivas para el Ultra, incorporación de baterías de silicio-carbono y un rediseño del módulo de cámaras que elimina el autoenfoque láser por primera vez desde 2021.",
       "puntos_clave": [
-        "S27 Ultra prescindirá del módulo láser de enfoque tras cinco años de uso",
-        "Confirmado el uso de memoria LPDDR6 para el modelo Ultra",
-        "Detalle estético: las cámaras secundarias y el flash irán ligeramente integrados/recesados en el cuerpo",
-        "Galaxy A18 5G en fase de filtración con colores estándar"
+        "Filtraciones de precios sitúan al Galaxy S27 Ultra y al nuevo S27 Pro en rangos sensiblemente más costosos.",
+        "El Galaxy S27 Ultra prescindirá del módulo de autoenfoque láser y estrenará una pantalla de privacidad mejorada exclusiva frente al modelo Pro.",
+        "Se confirman planes para baterías de silicio-carbono en la serie S27 y compatibilidad con memoria LPDDR6 en la variante Ultra."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios expresan preocupación por los cambios en las políticas de soporte y frustraciones sobre la durabilidad estética de los plegables.",
+      "resumen": "La comunidad Galaxy expresa descontento ante el encarecimiento del mantenimiento de dispositivos plegables y debate sobre carencias de software en el Galaxy Z Fold 8 frente a la creciente presión competitiva del mercado.",
       "puntos_clave": [
-        "Descontento general tras la eliminación del servicio de reemplazo gratuito de protectores de pantalla",
-        "Debate encendido sobre el diseño estético de la serie S27",
-        "Reportes recurrentes sobre tiempos de espera excesivos en servicios técnicos oficiales"
+        "Malestar por la decisión de Samsung de finalizar los reemplazos gratuitos del protector de pantalla en plegables y duplicar su coste de reparación.",
+        "Propietarios del Galaxy Z Fold 8 reclaman la función de perfiles multiusuario, disponible en las Galaxy Tab pero ausente en el formato plegable.",
+        "Debates sobre la cuota de mercado del Galaxy Z Fold 8 y el impacto de nuevos competidores directos en el segmento prémium."
       ]
     }
   ]
