@@ -1,31 +1,29 @@
 {
-  "fecha_actualizacion": "05/12/2026 08:42",
-  "titular_semana": "Filtraciones masivas del Galaxy S27 y novedades técnicas en la Beta 2 de One UI 9.5",
+  "fecha_actualizacion": "05/12/2026 16:39",
+  "titular_semana": "Filtraciones técnicas del Galaxy S27 y novedades de One UI 9.5 marcan la semana de Samsung",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung avanza con la segunda beta de One UI 9.5 enfocada en la corrección de errores e integración de funciones fotográficas avanzadas, mientras el análisis de código desmiente los rumores de un cambio a 'Galaxy OS' y confirma la continuidad hacia One UI 10.",
+      "resumen": "Samsung liberó la segunda beta de One UI 9.5 con correcciones de errores y optimizaciones. La ingeniería inversa de su software desmintió el rumor del cambio a un supuesto 'Galaxy OS' confirmando One UI 10, además de revelar soporte para zoom 3x in-sensor mediante Camera Assistant y la identidad del sistema de diseño 'Fluid AI'.",
       "puntos_clave": [
-        "One UI 9.5 Beta 2 añade en el código soporte para zoom de recorte 3x en el sensor principal mediante Camera Assistant.",
-        "Se descubren configuraciones para grabación de vídeo 'Open Gate' en las cuatro cámaras del futuro Galaxy S27.",
-        "Se desmienten los rumores sobre 'Galaxy OS'; el sistema mantiene referencias directas al desarrollo de One UI 10."
+        "Despliegue de One UI 9.5 Beta 2 con soporte de zoom 3x in-sensor para Camera Assistant.",
+        "Referencias de código confirman One UI 10 y descartan la transición a 'Galaxy OS'."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Se intensifican los datos técnicos y comerciales de la serie Galaxy S27: subida de precios en las variantes Pro y Ultra, eliminación del clásico enfoque láser y cambios en el diseño físico de las cámaras traseras.",
+      "resumen": "Se intensifican los datos de la serie Galaxy S27: se proyecta una subida de precios en los modelos Pro y Ultra, además de un rediseño que suprimirá el sensor de enfoque láser por primera vez desde el S21 Ultra. Asimismo, el S27 Ultra contaría con una pantalla Privacy Display mejorada y ambos modelos adoptarían un sensor frontal de 16 MP.",
       "puntos_clave": [
-        "El Galaxy S27 Ultra eliminará el módulo de enfoque automático láser presente desde el S21 Ultra y adoptará una pantalla de privacidad exclusiva.",
-        "Corrección en los renders del S27 Ultra/Pro: solo sobresalen dos cámaras principales, mientras que el teleobjetivo y el flash van ligeramente empotrados.",
-        "Se prevé un salto a cámaras frontales de 16 MP con soporte de grabación en formato completo (Open Gate)."
+        "Galaxy S27 Ultra eliminará el enfoque láser y renovará la disposición física del módulo fotográfico.",
+        "Pantalla con privacidad avanzada exclusiva para el S27 Ultra y salto a sensores selfie de 16 MP."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La comunidad de usuarios de la línea plegable expresa malestar ante el fin del soporte gratuito para la sustitución de protectores de pantalla oficiales, mientras se discute la presión competitiva en ventas que enfrenta el Galaxy Z Fold 8.",
+      "resumen": "Malestar notable entre los usuarios de plegables tras la decisión de Samsung de finalizar los reemplazos gratuitos de láminas protectoras de pantalla y duplicar su coste de servicio. Por otro lado, usuarios en foros reportan problemas de fatiga visual con los paneles del S26 Ultra frente a generaciones previas, mientras el Fold 8 sufre una agresiva presión comercial.",
       "puntos_clave": [
-        "Samsung finaliza el programa de reemplazo gratuito del protector de pantalla en dispositivos Galaxy Z y duplica su coste de reparación.",
-        "Debate entre usuarios sobre las agresivas promociones post-Black Friday para retener cuota de mercado frente a nuevos rivales del segmento plegable."
+        "Rechazo generalizado al cobro y encarecimiento del reemplazo oficial de protectores plegables.",
+        "Reportes crecientes de usuarios sobre molestias oculares asociadas a la pantalla del Galaxy S26 Ultra."
       ]
     }
   ]
