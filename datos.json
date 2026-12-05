@@ -1,32 +1,31 @@
 {
-  "fecha_actualizacion": "05/12/2026 00:56",
-  "titular_semana": "Filtraciones del Galaxy S27, novedades en One UI 9.5 Beta 2 y cambios polémicos en el soporte de plegables",
+  "fecha_actualizacion": "05/12/2026 08:42",
+  "titular_semana": "Filtraciones masivas del Galaxy S27 y novedades técnicas en la Beta 2 de One UI 9.5",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung avanza en el despliegue de One UI 9.5 Beta 2 con mejoras de estabilidad y funciones de cámara descubiertas en su código, mientras el análisis interno del sistema desmiente un supuesto cambio de nombre a Galaxy OS al confirmar referencias directas a One UI 10.",
+      "resumen": "Samsung avanza con la segunda beta de One UI 9.5 enfocada en la corrección de errores e integración de funciones fotográficas avanzadas, mientras el análisis de código desmiente los rumores de un cambio a 'Galaxy OS' y confirma la continuidad hacia One UI 10.",
       "puntos_clave": [
-        "El código de One UI 9.5 Beta 2 revela soporte para zoom 3x por recorte en sensor mediante Camera Assistant y grabación de vídeo Open Gate en todas las cámaras.",
-        "Análisis de componentes del sistema confirma el desarrollo formal de One UI 10, descartando el supuesto rebranding a Galaxy OS.",
-        "Se revela el vídeo conceptual del nuevo sistema de diseño 'Fluid AI' galardonado en los premios Red Dot Design."
+        "One UI 9.5 Beta 2 añade en el código soporte para zoom de recorte 3x en el sensor principal mediante Camera Assistant.",
+        "Se descubren configuraciones para grabación de vídeo 'Open Gate' en las cuatro cámaras del futuro Galaxy S27.",
+        "Se desmienten los rumores sobre 'Galaxy OS'; el sistema mantiene referencias directas al desarrollo de One UI 10."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "La serie Galaxy S27 centra las filtraciones con detalles sobre incrementos de precio, mejoras de pantalla exclusivas para el Ultra, incorporación de baterías de silicio-carbono y un rediseño del módulo de cámaras que elimina el autoenfoque láser por primera vez desde 2021.",
+      "resumen": "Se intensifican los datos técnicos y comerciales de la serie Galaxy S27: subida de precios en las variantes Pro y Ultra, eliminación del clásico enfoque láser y cambios en el diseño físico de las cámaras traseras.",
       "puntos_clave": [
-        "Filtraciones de precios sitúan al Galaxy S27 Ultra y al nuevo S27 Pro en rangos sensiblemente más costosos.",
-        "El Galaxy S27 Ultra prescindirá del módulo de autoenfoque láser y estrenará una pantalla de privacidad mejorada exclusiva frente al modelo Pro.",
-        "Se confirman planes para baterías de silicio-carbono en la serie S27 y compatibilidad con memoria LPDDR6 en la variante Ultra."
+        "El Galaxy S27 Ultra eliminará el módulo de enfoque automático láser presente desde el S21 Ultra y adoptará una pantalla de privacidad exclusiva.",
+        "Corrección en los renders del S27 Ultra/Pro: solo sobresalen dos cámaras principales, mientras que el teleobjetivo y el flash van ligeramente empotrados.",
+        "Se prevé un salto a cámaras frontales de 16 MP con soporte de grabación en formato completo (Open Gate)."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La comunidad Galaxy expresa descontento ante el encarecimiento del mantenimiento de dispositivos plegables y debate sobre carencias de software en el Galaxy Z Fold 8 frente a la creciente presión competitiva del mercado.",
+      "resumen": "La comunidad de usuarios de la línea plegable expresa malestar ante el fin del soporte gratuito para la sustitución de protectores de pantalla oficiales, mientras se discute la presión competitiva en ventas que enfrenta el Galaxy Z Fold 8.",
       "puntos_clave": [
-        "Malestar por la decisión de Samsung de finalizar los reemplazos gratuitos del protector de pantalla en plegables y duplicar su coste de reparación.",
-        "Propietarios del Galaxy Z Fold 8 reclaman la función de perfiles multiusuario, disponible en las Galaxy Tab pero ausente en el formato plegable.",
-        "Debates sobre la cuota de mercado del Galaxy Z Fold 8 y el impacto de nuevos competidores directos en el segmento prémium."
+        "Samsung finaliza el programa de reemplazo gratuito del protector de pantalla en dispositivos Galaxy Z y duplica su coste de reparación.",
+        "Debate entre usuarios sobre las agresivas promociones post-Black Friday para retener cuota de mercado frente a nuevos rivales del segmento plegable."
       ]
     }
   ]
