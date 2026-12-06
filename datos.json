@@ -1,32 +1,31 @@
 {
-  "fecha_actualizacion": "06/12/2026 00:42",
-  "titular_semana": "Filtraciones del Galaxy S27 revelan cambios de diseño y precios al alza mientras One UI 9.5 Beta 2 avanza",
+  "fecha_actualizacion": "06/12/2026 08:42",
+  "titular_semana": "Filtraciones clave del Galaxy S27 Ultra, novedades en One UI 9.5 Beta 2 y críticas al rediseño estético",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung acelera el desarrollo de One UI 9.5 con el lanzamiento de su segunda beta, corrigiendo errores e integrando nuevas capacidades de cámara, mientras el análisis de código disipa rumores sobre un cambio de nombre del sistema.",
+      "resumen": "Samsung acelera el desarrollo de su capa de personalización con el despliegue de la segunda beta de One UI 9.5. Además de solucionar fallos de estabilidad previos, el código revela la integración de un zoom por recorte de sensor 3x directamente desde la cámara principal, configurable a través de Camera Assistant.",
       "puntos_clave": [
-        "One UI 9.5 Beta 2 introduce en su código soporte para recorte de sensor 3x en la cámara principal mediante Camera Assistant.",
-        "El análisis interno de One UI 9.5 confirma referencias directas a One UI 10, descartando el supuesto reemplazo por 'Galaxy OS'.",
-        "Se filtra el metraje completo del sistema de interfaz 'Fluid AI' tras su registro en los premios Red Dot Design."
+        "Despliegue de One UI 9.5 Beta 2 centrado en correcciones de rendimiento y estabilidad.",
+        "Descubierto en código el parámetro 'SUPPORT_CAMERA_ASSISTANT_ZOOM_X3' para zoom in-sensor de 3 aumentos."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "La futura línea Galaxy S27 enfrenta filtraciones clave sobre costes y cambios estructurales, destacando un rediseño del módulo fotográfico y diferenciación técnica entre las variantes Pro y Ultra.",
+      "resumen": "La futura línea Galaxy S27 concentra la atención técnica: el modelo Ultra prescindirá del sensor láser de enfoque por primera vez desde el S21 Ultra, adoptará una pantalla mejorada de alta privacidad y brillo superior, e incorporará baterías de silicio-carbono junto a un aumento generalizado de precios. Paralelamente, Samsung da por finalizado el programa de reemplazo gratuito del protector de pantalla para plegables, duplicando su tarifa oficial.",
       "puntos_clave": [
-        "Filtraciones de precios apuntan a un encarecimiento notable del Galaxy S27 Ultra y del modelo S27 Pro.",
-        "El Galaxy S27 Ultra prescindirá del sensor láser de enfoque automático por primera vez desde el S21 Ultra, modificando el relieve de sus cámaras traseras.",
-        "La tecnología de pantalla 'Privacy Display' mejorada se mantendrá como exclusiva del S27 Ultra, omitiéndose en el S27 Pro."
+        "El Galaxy S27 Ultra eliminará el módulo de autofoco láser y rediseñará el relieve de sus sensores fotográficos.",
+        "Filtrada una subida de precios para los Galaxy S27 Ultra y Pro, acompañados de mayor brillo de pantalla y tecnología de silicio-carbono.",
+        "Fin de los cambios gratuitos de protectores de pantalla para la gama Galaxy Z Fold y Z Flip con aumento en el coste de sustitución."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La comunidad de usuarios muestra malestar ante cambios en las políticas de mantenimiento de plegables, críticas hacia el nuevo lenguaje estético del S27 Ultra y debates sobre ergonomía visual en paneles recientes.",
+      "resumen": "La comunidad muestra división ante el rumbo visual y de soporte de la marca. Existe rechazo en redes al presunto diseño trasero del Galaxy S27 Ultra, mientras que los usuarios del ecosistema plegable reclaman funciones esenciales de tablet en One UI (como los perfiles multiusuario) y critican la retirada de coberturas de mantenimiento de pantalla.",
       "puntos_clave": [
-        "Fuerte descontento por el fin del reemplazo gratuito del protector de pantalla en terminales Galaxy Z Fold y la duplicación de su tarifa oficial.",
-        "Rechazo en foros y redes sociales hacia la disposición asimétrica del módulo de cámaras filtrado para el Galaxy S27 Ultra.",
-        "Usuarios reportan mayor fatiga ocular en el panel del S26 Ultra frente al S25 Ultra bajo configuraciones de resolución idénticas."
+        "Controversia en redes por el módulo de cámaras asimétrico del Galaxy S27 Ultra, catalogado por entusiastas como una involución estética.",
+        "Peticiones recurrentes en Reddit y X para habilitar perfiles multiusuario en la interfaz del Galaxy Z Fold.",
+        "Debate constante sobre la fluidez de las animaciones del sistema frente a capas de personalización competidoras."
       ]
     }
   ]
