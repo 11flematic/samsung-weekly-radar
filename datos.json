@@ -1,32 +1,31 @@
 {
-  "fecha_actualizacion": "07/12/2026 00:42",
-  "titular_semana": "Filtraciones clave de la serie Galaxy S27 y despliegue de One UI 9.5 Beta 2 marcan la actualidad de Samsung",
+  "fecha_actualizacion": "07/12/2026 09:19",
+  "titular_semana": "Filtraciones del Galaxy S27 marcan una evolución estética y técnica controvertida",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung avanza en el desarrollo de One UI 9.5 con la distribución de su segunda versión beta, introduciendo diversas correcciones y nuevas funciones para el apartado fotográfico.",
+      "resumen": "Samsung continúa el despliegue de la segunda beta de One UI 9.5, la cual integra nuevas optimizaciones para la cámara, destacando una función de zoom por recorte en sensor 3x accesible desde Camera Assistant.",
       "puntos_clave": [
-        "Despliegue de la Beta 2 de One UI 9.5 con parches de estabilidad y corrección de errores.",
-        "Detección en código de soporte para zoom 3x mediante recorte de sensor gestionable con Camera Assistant."
+        "Nueva función de zoom 3x mediante recorte de sensor en cámara principal",
+        "Ajustes de estabilidad en la segunda beta de One UI 9.5"
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "La futura línea Galaxy S27 acapara la atención con cambios sustanciales en diseño, la eliminación de sensores históricos y una presunta subida de precios para los modelos Pro y Ultra.",
+      "resumen": "Los detalles sobre la serie Galaxy S27 apuntan a un cambio de diseño significativo, eliminando el módulo de enfoque láser tras años de uso, además de un incremento en el brillo de pantalla para el modelo Ultra y ajustes en el relieve de las cámaras.",
       "puntos_clave": [
-        "El Galaxy S27 Ultra prescindirá del sensor láser de enfoque automático por primera vez desde el Galaxy S21 Ultra.",
-        "Se filtra una pantalla con privacidad integrada exclusiva para el S27 Ultra, descartada para el modelo Pro.",
-        "Los esquemas de diseño revelan que solo las dos cámaras principales izquierdas sobresaldrán del chasis en los modelos S27.",
-        "Fin del reemplazo gratuito del protector de pantalla para la gama Galaxy Z Fold, duplicando además su coste."
+        "S27 Ultra prescinde del módulo de enfoque láser",
+        "Filtración de precios: incremento esperado en modelos Pro y Ultra",
+        "Discrepancia en diseño: cámaras integradas al ras en modelos Pro/Ultra"
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios debaten el impacto comercial y la durabilidad de los plegables frente a la competencia, mientras persisten las quejas sobre las animaciones del sistema y la estética de los wearables.",
+      "resumen": "Los usuarios debaten sobre la estética de la próxima generación, criticando algunos cambios en el diseño del S27 Ultra, mientras se consolida la transición hacia el sistema Fluid AI y persisten quejas sobre el fin de los reemplazos gratuitos de protectores de pantalla.",
       "puntos_clave": [
-        "Debate en torno a la adopción real del Galaxy Z Fold 8 y la presión comercial de nuevos competidores plegables.",
-        "Persistencia de críticas hacia la fluidez de las animaciones de One UI en comparación con capas de personalización rivales.",
-        "Descontento generalizado por el incremento en el coste de mantenimiento de los protectores de pantalla en plegables."
+        "Descontento en redes sociales por la regresión estética del S27 Ultra",
+        "Interés por el nuevo sistema Fluid AI de Samsung",
+        "Quejas por la retirada del servicio gratuito de sustitución de protectores de pantalla"
       ]
     }
   ]
