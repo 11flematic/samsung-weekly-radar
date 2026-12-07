@@ -1,31 +1,32 @@
 {
-  "fecha_actualizacion": "06/12/2026 16:37",
-  "titular_semana": "Filtraciones del Galaxy S27 anticipan subida de precios y rediseño mientras avanza One UI 9.5 Beta 2",
+  "fecha_actualizacion": "07/12/2026 00:42",
+  "titular_semana": "Filtraciones clave de la serie Galaxy S27 y despliegue de One UI 9.5 Beta 2 marcan la actualidad de Samsung",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung ha comenzado el despliegue de One UI 9.5 Beta 2 centrado en parches de estabilidad y corrección de errores. El análisis del código revela además la integración de una función de recorte de sensor 3x para la cámara principal, gestionable mediante Camera Assistant.",
+      "resumen": "Samsung avanza en el desarrollo de One UI 9.5 con la distribución de su segunda versión beta, introduciendo diversas correcciones y nuevas funciones para el apartado fotográfico.",
       "puntos_clave": [
-        "Despliegue de la segunda beta de One UI 9.5 con corrección de fallos del sistema.",
-        "Detección de soporte en código para zoom 3x in-sensor crop destinado a futuras cámaras Galaxy."
+        "Despliegue de la Beta 2 de One UI 9.5 con parches de estabilidad y corrección de errores.",
+        "Detección en código de soporte para zoom 3x mediante recorte de sensor gestionable con Camera Assistant."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Nuevos reportes sobre la serie Galaxy S27 apuntan a un encarecimiento de los modelos Pro y Ultra. En hardware, el Ultra incorporaría en exclusiva una pantalla con tecnología de privacidad y prescindiría por primera vez del sensor de enfoque láser, alterando el módulo de cámaras donde solo sobresaldrán dos lentes.",
+      "resumen": "La futura línea Galaxy S27 acapara la atención con cambios sustanciales en diseño, la eliminación de sensores históricos y una presunta subida de precios para los modelos Pro y Ultra.",
       "puntos_clave": [
-        "Aumento de precio previsto para el Galaxy S27 Ultra y la variante Pro.",
-        "El S27 Ultra integrará una nueva pantalla de privacidad y eliminará el módulo de enfoque láser presente desde el S21 Ultra.",
-        "Detalles de diseño revelan cámaras con relieve asimétrico: solo sobresalen las dos lentes izquierdas."
+        "El Galaxy S27 Ultra prescindirá del sensor láser de enfoque automático por primera vez desde el Galaxy S21 Ultra.",
+        "Se filtra una pantalla con privacidad integrada exclusiva para el S27 Ultra, descartada para el modelo Pro.",
+        "Los esquemas de diseño revelan que solo las dos cámaras principales izquierdas sobresaldrán del chasis en los modelos S27.",
+        "Fin del reemplazo gratuito del protector de pantalla para la gama Galaxy Z Fold, duplicando además su coste."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La comunidad muestra descontento ante las decisiones de diseño filtradas del S27 Ultra y critica el fin del reemplazo gratuito de protectores en dispositivos plegables. Paralelamente, persiste la discusión sobre la velocidad y fluidez de las animaciones frente a marcas rivales.",
+      "resumen": "Los usuarios debaten el impacto comercial y la durabilidad de los plegables frente a la competencia, mientras persisten las quejas sobre las animaciones del sistema y la estética de los wearables.",
       "puntos_clave": [
-        "Fuerte rechazo de entusiastas y analistas en X/Reddit al lenguaje visual filtrado del Galaxy S27 Ultra.",
-        "Malestar por la retirada de los recambios gratis de protectores de pantalla en los Galaxy Fold.",
-        "Debate dividido sobre animaciones del sistema: interés por nuevos efectos de inicio frente a críticas por quedar detrás de capas asiáticas."
+        "Debate en torno a la adopción real del Galaxy Z Fold 8 y la presión comercial de nuevos competidores plegables.",
+        "Persistencia de críticas hacia la fluidez de las animaciones de One UI en comparación con capas de personalización rivales.",
+        "Descontento generalizado por el incremento en el coste de mantenimiento de los protectores de pantalla en plegables."
       ]
     }
   ]
