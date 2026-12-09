@@ -1,29 +1,31 @@
 {
-  "fecha_actualizacion": "08/12/2026 16:57",
-  "titular_semana": "Filtraciones masivas de One UI 9.5 revelan la 'Dynamic Island' de Samsung y novedades para los futuros Galaxy S27.",
+  "fecha_actualizacion": "09/12/2026 00:56",
+  "titular_semana": "One UI 9.5 revela su versión de la Dynamic Island mientras se perfilan los cambios de cámara y precios del Galaxy S27 Ultra",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "La beta de One UI 9.5 está destapando funciones clave, incluyendo la versión propia de Samsung de la 'Dynamic Island' probada en código y una nueva animación de fusión de gotas de líquido en Quick Share.",
+      "resumen": "El código de One UI 9.5 Beta 2 ha destapado importantes novedades de software: la implementación propia de una interfaz dinámica flotante, mejoras de fluidez en Quick Share con animaciones de fusión líquida y la integración de zoom 3x por recorte de sensor gestionable desde Camera Assistant.",
       "puntos_clave": [
-        "Clon funcional de la Dynamic Island descubierto en código de One UI 9.5.",
-        "Nuevas funciones de cámara filtradas, como zoom de recorte en sensor de 3x controlable por Camera Assistant."
+        "Extracción funcional de la 'Dynamic Island' de Samsung desde el código de One UI 9.5 proyectada para debutar en la serie S27.",
+        "Soporte de zoom 3x en sensor directo desde la cámara principal añadido en el código de Camera Assistant.",
+        "Nuevas microanimaciones de gotas líquidas añadidas a la transferencia de archivos en Quick Share."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Aparecen detalles sobre los planes para 2027 y la serie Galaxy S27, destacando un posible aumento de precio moderado en el modelo Ultra y cambios importantes en diseño y componentes.",
+      "resumen": "Se confirman ajustes estructurales para los próximos buques insignia: el Galaxy S27 Ultra prescindirá del sensor de enfoque láser por primera vez desde el S21 Ultra, mientras que la estrategia comercial apunta a contener subidas de precio en las variantes base. En el horizonte de 2027, el Galaxy Z Fold 9 adoptará un formato exterior más ancho.",
       "puntos_clave": [
-        "El Galaxy S27 Ultra eliminará por primera vez el módulo de enfoque láser desde su estreno en el S21 Ultra.",
-        "Samsung planea un enfoque agresivo hacia los formatos anchos para el Galaxy Z Fold 9 en 2027."
+        "Eliminación definitiva del módulo de autoenfoque láser en el Galaxy S27 Ultra.",
+        "Previsión de subida de precio reducida y limitada exclusivamente al modelo Ultra en la gama S27.",
+        "Hoja de ruta para 2027 enfocada en un diseño más ancho para el Z Fold 9 y primeros rumores de baterías de 6.000 mAh para la serie S28."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios en redes debaten intensamente sobre la evolución visual de la interfaz y las estrategias de compra ante los ciclos de los dispositivos.",
+      "resumen": "La comunidad muestra división respecto al rendimiento visual de One UI 9.5 Beta 2: mientras las nuevas animaciones de pantalla de inicio y Quick Share gustan estéticamente, persisten quejas duras sobre la lentitud de las transiciones del sistema en comparación con capas de personalización rivales.",
       "puntos_clave": [
-        "Discusión en la comunidad sobre las animaciones del sistema de Samsung frente a la competencia.",
-        "Recomendaciones activas sobre ofertas post-Black Friday y la conveniencia de adquirir generaciones anteriores como los Galaxy Z Fold 8."
+        "Persistencia de críticas hacia la velocidad y cadencia de las animaciones de One UI en comparación directa con competidores como ColorOS.",
+        "Expectación y acogida positiva ante las primeras pruebas de la barra dinámica adaptada en pantallas Galaxy existentes."
       ]
     }
   ]
