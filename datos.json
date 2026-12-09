@@ -1,31 +1,33 @@
 {
-  "fecha_actualizacion": "09/12/2026 00:56",
-  "titular_semana": "One UI 9.5 revela su versión de la Dynamic Island mientras se perfilan los cambios de cámara y precios del Galaxy S27 Ultra",
+  "fecha_actualizacion": "09/12/2026 09:45",
+  "titular_semana": "One UI 9.5 anticipa su propia versión de la Isla Dinámica mientras se revelan cambios de hardware para la serie Galaxy S27",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "El código de One UI 9.5 Beta 2 ha destapado importantes novedades de software: la implementación propia de una interfaz dinámica flotante, mejoras de fluidez en Quick Share con animaciones de fusión líquida y la integración de zoom 3x por recorte de sensor gestionable desde Camera Assistant.",
+      "resumen": "Las versiones preliminares de One UI 9.5 revelan importantes avances de software: se ha logrado ejecutar una interfaz interactiva equivalente a la Dynamic Island, se introducen nuevas animaciones de sistema más fluidas y se añade soporte en Camera Assistant para zoom 3x directo por recorte de sensor.",
       "puntos_clave": [
-        "Extracción funcional de la 'Dynamic Island' de Samsung desde el código de One UI 9.5 proyectada para debutar en la serie S27.",
-        "Soporte de zoom 3x en sensor directo desde la cámara principal añadido en el código de Camera Assistant.",
-        "Nuevas microanimaciones de gotas líquidas añadidas a la transferencia de archivos en Quick Share."
+        "Descubierta y activada en One UI 9.5 la función nativa similar a la Dynamic Island, prevista oficialmente para la serie Galaxy S27.",
+        "One UI 9.5 Beta 2 incluye soporte en Camera Assistant para recorte 3x del sensor de la cámara principal.",
+        "Nueva animación fluida de fusión estilo gota de agua integrada en el código de Samsung Quick Share."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Se confirman ajustes estructurales para los próximos buques insignia: el Galaxy S27 Ultra prescindirá del sensor de enfoque láser por primera vez desde el S21 Ultra, mientras que la estrategia comercial apunta a contener subidas de precio en las variantes base. En el horizonte de 2027, el Galaxy Z Fold 9 adoptará un formato exterior más ancho.",
+      "resumen": "Las filtraciones sobre la futura línea insignia señalan que el Galaxy S27 Ultra prescindirá del módulo de autoenfoque láser tras años de uso, limitando además los aumentos de precio al modelo más alto. A nivel estratégico, Samsung proyecta objetivos agresivos de cara a 2027 apostando por formatos plegables notablemente más anchos con el Z Fold 9.",
       "puntos_clave": [
-        "Eliminación definitiva del módulo de autoenfoque láser en el Galaxy S27 Ultra.",
-        "Previsión de subida de precio reducida y limitada exclusivamente al modelo Ultra en la gama S27.",
-        "Hoja de ruta para 2027 enfocada en un diseño más ancho para el Z Fold 9 y primeros rumores de baterías de 6.000 mAh para la serie S28."
+        "El Galaxy S27 Ultra eliminará el sensor de enfoque láser por primera vez desde el Galaxy S21 Ultra.",
+        "Se prevé una subida de precio contenida que afectará solo al modelo Ultra, manteniendo intactos los Galaxy S27 base.",
+        "Hoja de ruta para 2027 centrada en rediseñar el factor de forma del Galaxy Z Fold 9 hacia un formato más ancho.",
+        "Aparición en el mercado de accesorios preliminares de piel para el Galaxy S26 Ultra por parte de marcas especializadas."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La comunidad muestra división respecto al rendimiento visual de One UI 9.5 Beta 2: mientras las nuevas animaciones de pantalla de inicio y Quick Share gustan estéticamente, persisten quejas duras sobre la lentitud de las transiciones del sistema en comparación con capas de personalización rivales.",
+      "resumen": "La comunidad en redes analiza la evolución visual de Samsung: se valoran los efectos de personalización de pantalla y las mejoras progresivas, pero se mantiene la crítica sobre la fluidez de las animaciones frente a competidores asiáticos y la urgencia de modernizar la ergonomía de los teléfonos plegables.",
       "puntos_clave": [
-        "Persistencia de críticas hacia la velocidad y cadencia de las animaciones de One UI en comparación directa con competidores como ColorOS.",
-        "Expectación y acogida positiva ante las primeras pruebas de la barra dinámica adaptada en pantallas Galaxy existentes."
+        "Debate activo sobre el rendimiento visual: usuarios señalan que, pese a las mejoras, las animaciones de One UI siguen un paso por detrás de marcas chinas.",
+        "Interés positivo en torno a nuevas animaciones de transición y giro en la pantalla de inicio.",
+        "Llamados de analistas y usuarios a la directiva de Samsung para acelerar el desarrollo de buques insignia con formatos más anchos."
       ]
     }
   ]
