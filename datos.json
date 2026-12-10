@@ -1,30 +1,30 @@
 {
-  "fecha_actualizacion": "10/12/2026 09:54",
-  "titular_semana": "Samsung prepara One UI 9.5 con su propia versión de la Dynamic Island y perfila los cambios de diseño para los futuros Galaxy S27.",
+  "fecha_actualizacion": "10/12/2026 17:19",
+  "titular_semana": "Filtraciones del Galaxy S27 Ultra revelan cambios clave en diseño y cámaras, mientras Samsung prepara su propia versión de la Dynamic Island en One UI 9.5.",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Se descubren en One UI 9.5 novedades importantes como la implementación de una interfaz estilo 'Dynamic Island' propia de Samsung y nuevas animaciones fluidas en Quick Share.",
+      "resumen": "Se han descubierto indicios claros de la versión propia de Samsung de la Dynamic Island integrada en el código de One UI 9.5, la cual ya ha sido probada en dispositivos de la generación anterior.",
       "puntos_clave": [
-        "Filtración del clon de la Dynamic Island de Samsung descubierto en código de One UI 9.5.",
-        "Nuevas funciones de llamadas en One UI 9.5 enfocadas en seguridad y grabación de WhatsApp."
+        "One UI 9.5 incluirá la interfaz tipo Dynamic Island propia de Samsung.",
+        "Se filtraron videos prácticos probando la nueva función de software en un S26 Ultra."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Aparecen los primeros detalles sobre el hardware de la familia Galaxy S27, incluyendo el posible regreso de la versión de 128GB y cambios en el módulo de cámaras.",
+      "resumen": "Nuevos reportes sobre los flagships de 2027 detallan cambios drásticos en el S27 Ultra, la estrategia para los plegables y la confusión inicial sobre el almacenamiento base.",
       "puntos_clave": [
-        "El Galaxy S27 Ultra podría prescindir del módulo de enfoque láser por primera vez desde el S21 Ultra.",
-        "Se rumorea el retorno de la variante base de 128GB para la serie Galaxy S27.",
-        "Próximo lanzamiento del Galaxy Fit 4 en tres opciones de color."
+        "El Galaxy S27 Ultra eliminará por primera vez el módulo de enfoque láser desde su estreno en la serie S21 Ultra.",
+        "Se desmiente el rumor del modelo de 128GB: el Galaxy S27 mantendrá los 256GB como almacenamiento base.",
+        "El Galaxy Z Fold 9 priorizará un diseño más delgado acompañado de una batería de mayor capacidad para 2027."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios debaten intensamente en foros y redes sobre el posicionamiento de Samsung en wearables frente a la competencia y las ofertas agresivas en relojes inteligentes.",
+      "resumen": "Los usuarios en redes debaten intensamente sobre los cambios de diseño en la gama alta y las críticas al rendimiento de la división de smartwatches frente a la competencia.",
       "puntos_clave": [
-        "Preocupación y debate en la comunidad por los datos de envíos en el mercado de dispositivos wearables.",
-        "Descuentos notables en modelos anteriores como el Galaxy Watch 8 y Watch 9 en plena temporada de rebajas."
+        "Preocupación y debate en la comunidad ante la continua eliminación de componentes físicos en las cámaras Ultra.",
+        "Discusión sobre la pérdida de cuota de mercado en wearables frente al fuerte impulso de competidores globales."
       ]
     }
   ]
