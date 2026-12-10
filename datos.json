@@ -1,32 +1,30 @@
 {
-  "fecha_actualizacion": "10/12/2026 01:11",
-  "titular_semana": "Samsung prepara su propia Dynamic Island en One UI 9.5 y anticipa cambios drásticos en el Galaxy S27 Ultra",
+  "fecha_actualizacion": "10/12/2026 09:54",
+  "titular_semana": "Samsung prepara One UI 9.5 con su propia versión de la Dynamic Island y perfila los cambios de diseño para los futuros Galaxy S27.",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Las inspecciones de código en One UI 9.5 han revelado que Samsung trabaja en su propia interpretación de la 'Dynamic Island', ya funcional en pruebas internas. Paralelamente, la capa refina su fluidez visual con nuevas animaciones avanzadas, destacando transiciones fluidas de gotas líquidas en Quick Share.",
+      "resumen": "Se descubren en One UI 9.5 novedades importantes como la implementación de una interfaz estilo 'Dynamic Island' propia de Samsung y nuevas animaciones fluidas en Quick Share.",
       "puntos_clave": [
-        "Filtrada en vídeo y código de One UI 9.5 la interfaz dinámica estilo Dynamic Island destinada a la serie Galaxy S27.",
-        "Nuevas animaciones de sistema descubiertas en la beta, incluyendo un rediseño de transferencia en Quick Share."
+        "Filtración del clon de la Dynamic Island de Samsung descubierto en código de One UI 9.5.",
+        "Nuevas funciones de llamadas en One UI 9.5 enfocadas en seguridad y grabación de WhatsApp."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "La futura línea Galaxy S27 acapara las filtraciones: el S27 Ultra prescindiría del sensor de autoenfoque láser por primera vez desde el S21 Ultra y reestructuraría las opciones de zoom en su cámara. Además, surgen reportes de un polémico regreso de la variante base de 128 GB, mientras que la estrategia para 2027 contempla un Galaxy Z Fold 9 de formato más ancho y el debut del SSD magnético P7 Wanderer.",
+      "resumen": "Aparecen los primeros detalles sobre el hardware de la familia Galaxy S27, incluyendo el posible regreso de la versión de 128GB y cambios en el módulo de cámaras.",
       "puntos_clave": [
-        "El Galaxy S27 Ultra eliminaría el módulo de enfoque láser y rediseñaría la interfaz de zoom.",
-        "Reportes apuntan al regreso de opciones de almacenamiento base de 128 GB para la serie S27.",
-        "Planes de 2027 revelan un rediseño más ancho para el Galaxy Z Fold 9 y objetivos de venta agresivos.",
-        "Anuncio del SSD portátil P7 Wanderer con sujeción magnética para smartphones."
+        "El Galaxy S27 Ultra podría prescindir del módulo de enfoque láser por primera vez desde el S21 Ultra.",
+        "Se rumorea el retorno de la variante base de 128GB para la serie Galaxy S27.",
+        "Próximo lanzamiento del Galaxy Fit 4 en tres opciones de color."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Existe inquietud en foros y redes sociales ante la caída del 25,5% interanual en los envíos de wearables de Samsung frente al crecimiento de rivales como Huawei. Los usuarios también critican la aparente pérdida de diferenciación estética de los próximos buques insignia y el posible retroceso a los 128 GB de almacenamiento base.",
+      "resumen": "Los usuarios debaten intensamente en foros y redes sobre el posicionamiento de Samsung en wearables frente a la competencia y las ofertas agresivas en relojes inteligentes.",
       "puntos_clave": [
-        "Debate encendido por la pérdida de cuota de mercado en la división de relojes inteligentes Galaxy Watch.",
-        "Rechazo generalizado ante los rumores de un modelo base de 128 GB en la gama alta de 2027.",
-        "Comparaciones sobre el diseño exterior del S27 Ultra frente a dispositivos de gama media competidores."
+        "Preocupación y debate en la comunidad por los datos de envíos en el mercado de dispositivos wearables.",
+        "Descuentos notables en modelos anteriores como el Galaxy Watch 8 y Watch 9 en plena temporada de rebajas."
       ]
     }
   ]
