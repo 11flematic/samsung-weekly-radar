@@ -1,29 +1,30 @@
 {
-  "fecha_actualizacion": "11/12/2026 09:38",
-  "titular_semana": "Samsung prepara la serie S27 con cambios en la interfaz y estrategia de almacenamiento",
+  "fecha_actualizacion": "11/12/2026 17:12",
+  "titular_semana": "One UI 9.5 revela su versión de la 'Isla Dinámica' mientras se perfilan los Galaxy S27 y Z Fold 9",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Se han descubierto nuevas funcionalidades en la beta de One UI 9.5, incluyendo una integración similar a la Dynamic Island y animaciones avanzadas en Quick Share.",
+      "resumen": "El análisis de código de One UI 9.5 ha dejado al descubierto la alternativa propia de Samsung a la Dynamic Island, ejecutada con éxito de forma preliminar en un Galaxy S26 Ultra antes de su lanzamiento formal. Además, se han detectado nuevas animaciones de interfaz de alta fluidez, destacando una transición de fusión de gotas líquidas en Quick Share.",
       "puntos_clave": [
-        "Desarrollo interno de una función estilo Dynamic Island confirmada en código",
-        "Nuevas animaciones de 'fusión líquida' descubiertas en Quick Share"
+        "One UI 9.5 integra una interfaz interactiva tipo Dynamic Island prevista para la serie Galaxy S27.",
+        "Nuevas microanimaciones de fusión líquida descubiertas en el código interno de Quick Share."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Se descarta el modelo de 128GB para el Galaxy S27, confirmando que la serie mantendrá los 256GB como base. A largo plazo, Samsung apuesta por un Galaxy Z Fold 9 más delgado y con mayor capacidad de batería.",
+      "resumen": "El Galaxy Z Fold 9 apunta a un cuerpo más delgado y mayor batería para 2027, respaldado por patentes de bisagras motorizadas con sensores de apertura. En la gama tradicional, se desmiente el regreso a los 128GB en el Galaxy S27 confirmando 256GB base, junto a retoques en la app de cámara. En accesorios, los Galaxy Buds 4 preparan funciones nativas de detección del sueño.",
       "puntos_clave": [
-        "Serie Galaxy S27 partirá de 256GB de almacenamiento",
-        "Diseño del próximo Z Fold 9 enfocado en delgadez y batería superior"
+        "Galaxy Z Fold 9: Chasis más estilizado, batería ampliada y patentes de bisagra motorizada.",
+        "Desmentido el modelo de 128GB para el Galaxy S27; la producción en masa mantendrá 256GB de base.",
+        "Los próximos Galaxy Buds 4 sumarán capacidades avanzadas de monitorización del sueño."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Existe preocupación por el rendimiento de Samsung en el mercado global de wearables tras reportes de una caída significativa en envíos, mientras los usuarios debaten sobre el diseño de la futura gama S27.",
+      "resumen": "La comunidad debate con escepticismo el rumbo comercial de la marca tras reportarse una caída interanual del 25.5% en envíos de wearables frente al avance de rivales como Huawei. Paralelamente, genera expectación el movimiento corporativo de TM Roh al invertir 14.500 millones de dólares en gestión térmica y climatización para IA (Modexus), interpretado por algunos usuarios como una diversificación defensiva ante la madurez del mercado móvil.",
       "puntos_clave": [
-        "Inquietud por la pérdida de cuota de mercado en wearables frente a competidores",
-        "Debate activo en redes sobre el parecido estético entre los renders del S27 Ultra y modelos de gama media de la competencia"
+        "Preocupación por la pérdida de tracción de la línea Galaxy Watch frente al dominio de Huawei en wearables.",
+        "Debate en foros sobre la multimillonaria adquisición de Modexus Solutions y el futuro del negocio móvil."
       ]
     }
   ]
