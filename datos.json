@@ -1,30 +1,35 @@
 {
-  "fecha_actualizacion": "11/12/2026 17:12",
-  "titular_semana": "One UI 9.5 revela su versión de la 'Isla Dinámica' mientras se perfilan los Galaxy S27 y Z Fold 9",
+  "fecha_actualizacion": "12/12/2026 01:04",
+  "titular_semana": "One UI 9.5 revela su propia Isla Dinámica mientras se define el futuro del Galaxy Z Fold 9 y la serie S27",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "El análisis de código de One UI 9.5 ha dejado al descubierto la alternativa propia de Samsung a la Dynamic Island, ejecutada con éxito de forma preliminar en un Galaxy S26 Ultra antes de su lanzamiento formal. Además, se han detectado nuevas animaciones de interfaz de alta fluidez, destacando una transición de fusión de gotas líquidas en Quick Share.",
+      "resumen": "One UI 9.5 avanza con importantes novedades visuales y herramientas de Galaxy AI, al tiempo que define el límite de soporte para terminales emblemáticos de generaciones previas.",
       "puntos_clave": [
-        "One UI 9.5 integra una interfaz interactiva tipo Dynamic Island prevista para la serie Galaxy S27.",
-        "Nuevas microanimaciones de fusión líquida descubiertas en el código interno de Quick Share."
+        "One UI 9.5 integrará una interfaz interactiva tipo Isla Dinámica y nuevas animaciones fluidas en Quick Share.",
+        "Galaxy AI sumará herramientas para recomponer fotos torcidas y convertir imágenes fijas en vídeos cortos generados por IA.",
+        "La serie Galaxy S23 y dispositivos de la era Android 13 quedarán fuera del ciclo de actualización a One UI 9.5.",
+        "Expert RAW se sincronizará con Galaxy Enhance-X para permitir la creación y aplicación de filtros personalizados."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "El Galaxy Z Fold 9 apunta a un cuerpo más delgado y mayor batería para 2027, respaldado por patentes de bisagras motorizadas con sensores de apertura. En la gama tradicional, se desmiente el regreso a los 128GB en el Galaxy S27 confirmando 256GB base, junto a retoques en la app de cámara. En accesorios, los Galaxy Buds 4 preparan funciones nativas de detección del sueño.",
+      "resumen": "Los planes de hardware apuntan a un rediseño de chasis para el Galaxy Z Fold 9, ajustes en la cámara del S27 Ultra y nuevas patentes de automatización mecánica para plegables.",
       "puntos_clave": [
-        "Galaxy Z Fold 9: Chasis más estilizado, batería ampliada y patentes de bisagra motorizada.",
-        "Desmentido el modelo de 128GB para el Galaxy S27; la producción en masa mantendrá 256GB de base.",
-        "Los próximos Galaxy Buds 4 sumarán capacidades avanzadas de monitorización del sueño."
+        "El Galaxy Z Fold 9 adoptará un formato más ancho y delgado que albergará una batería de mayor capacidad.",
+        "Se desmiente el recorte de memoria: la línea Galaxy S27 mantendrá los 256 GB como estándar base de almacenamiento.",
+        "Samsung patenta un sistema de bisagras motorizadas con sensores para asistir automáticamente la apertura de plegables.",
+        "La aplicación de cámara del S27 Ultra planea prescindir de opciones clásicas de zoom para simplificar la interfaz."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La comunidad debate con escepticismo el rumbo comercial de la marca tras reportarse una caída interanual del 25.5% en envíos de wearables frente al avance de rivales como Huawei. Paralelamente, genera expectación el movimiento corporativo de TM Roh al invertir 14.500 millones de dólares en gestión térmica y climatización para IA (Modexus), interpretado por algunos usuarios como una diversificación defensiva ante la madurez del mercado móvil.",
+      "resumen": "Los usuarios y analistas debaten sobre el rumbo estratégico de la marca tras filtraciones de código, caídas en el segmento wearable y una brecha de seguridad interna.",
       "puntos_clave": [
-        "Preocupación por la pérdida de tracción de la línea Galaxy Watch frente al dominio de Huawei en wearables.",
-        "Debate en foros sobre la multimillonaria adquisición de Modexus Solutions y el futuro del negocio móvil."
+        "Desarrolladores logran activar la Isla Dinámica de One UI 9.5 de forma prematura en terminales S26 Ultra mediante ingeniería inversa.",
+        "Alarma en la comunidad por la filtración masiva de miles de documentos confidenciales de Samsung tras un ciberataque.",
+        "Debate encendido sobre el retroceso de Samsung en el mercado de wearables (-25,5% interanual) frente al crecimiento de Huawei.",
+        "Críticas persistentes por la pérdida progresiva de protagonismo e integración del S Pen en la gama alta."
       ]
     }
   ]
