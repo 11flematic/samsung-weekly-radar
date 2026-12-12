@@ -1,35 +1,32 @@
 {
-  "fecha_actualizacion": "12/12/2026 01:04",
-  "titular_semana": "One UI 9.5 revela su propia Isla Dinámica mientras se define el futuro del Galaxy Z Fold 9 y la serie S27",
+  "fecha_actualizacion": "12/12/2026 09:11",
+  "titular_semana": "Filtraciones clave de One UI 9.5, confirmación de 256GB en los S27 y objetivos agresivos para el Fold 9",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "One UI 9.5 avanza con importantes novedades visuales y herramientas de Galaxy AI, al tiempo que define el límite de soporte para terminales emblemáticos de generaciones previas.",
+      "resumen": "El análisis en profundidad de One UI 9.5 beta ha dejado al descubierto la alternativa propia de Samsung a la Dynamic Island, además de nuevas animaciones más fluidas y cambios previstos en la interfaz de cámara para futuros dispositivos insignia.",
       "puntos_clave": [
-        "One UI 9.5 integrará una interfaz interactiva tipo Isla Dinámica y nuevas animaciones fluidas en Quick Share.",
-        "Galaxy AI sumará herramientas para recomponer fotos torcidas y convertir imágenes fijas en vídeos cortos generados por IA.",
-        "La serie Galaxy S23 y dispositivos de la era Android 13 quedarán fuera del ciclo de actualización a One UI 9.5.",
-        "Expert RAW se sincronizará con Galaxy Enhance-X para permitir la creación y aplicación de filtros personalizados."
+        "Extraído y ejecutado en un S26 Ultra el equivalente a la Dynamic Island integrado en el código de One UI 9.5.",
+        "Identificada una nueva animación de fusión de gotas de agua en el código de Samsung Quick Share.",
+        "Ajustes previstos en la aplicación de cámara de Galaxy S27 que replantean las opciones clásicas de zoom."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Los planes de hardware apuntan a un rediseño de chasis para el Galaxy Z Fold 9, ajustes en la cámara del S27 Ultra y nuevas patentes de automatización mecánica para plegables.",
+      "resumen": "Se consolidan los planes de hardware para 2027: el Galaxy Z Fold 9 apostará por un chasis más delgado sin sacrificar batería, se desmiente el retroceso a los 128GB de almacenamiento base en la serie Galaxy S27 y emergen patentes de bisagras inteligentes asistidas por motor.",
       "puntos_clave": [
-        "El Galaxy Z Fold 9 adoptará un formato más ancho y delgado que albergará una batería de mayor capacidad.",
-        "Se desmiente el recorte de memoria: la línea Galaxy S27 mantendrá los 256 GB como estándar base de almacenamiento.",
-        "Samsung patenta un sistema de bisagras motorizadas con sensores para asistir automáticamente la apertura de plegables.",
-        "La aplicación de cámara del S27 Ultra planea prescindir de opciones clásicas de zoom para simplificar la interfaz."
+        "El Galaxy Z Fold 9 proyecta una batería de mayor capacidad en un diseño significativamente más fino.",
+        "Desmentido oficial del rumor de 128GB: la serie Galaxy S27 mantendrá los 256GB como configuración base.",
+        "Patente registrada de bisagra motorizada con imanes y sensores para apertura inteligente en plegables."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios y analistas debaten sobre el rumbo estratégico de la marca tras filtraciones de código, caídas en el segmento wearable y una brecha de seguridad interna.",
+      "resumen": "La conversación en redes se divide entre el debate por la pérdida de terreno frente a Huawei en el sector de wearables y las críticas a la aparente falta de diferenciación estética en las líneas de diseño filtradas frente a terminales de gama media.",
       "puntos_clave": [
-        "Desarrolladores logran activar la Isla Dinámica de One UI 9.5 de forma prematura en terminales S26 Ultra mediante ingeniería inversa.",
-        "Alarma en la comunidad por la filtración masiva de miles de documentos confidenciales de Samsung tras un ciberataque.",
-        "Debate encendido sobre el retroceso de Samsung en el mercado de wearables (-25,5% interanual) frente al crecimiento de Huawei.",
-        "Críticas persistentes por la pérdida progresiva de protagonismo e integración del S Pen en la gama alta."
+        "Inquietud en la comunidad ante la caída del 25.5% en envíos de wearables de Samsung mientras la competencia crece.",
+        "Comparaciones críticas en X señalando similitudes visuales entre el diseño filtrado del S27 Ultra y modelos de gama media actuales.",
+        "Resurgimiento del tono satírico habitual de Samsung hacia Apple en sus últimas campañas."
       ]
     }
   ]
