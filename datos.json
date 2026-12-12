@@ -1,32 +1,31 @@
 {
-  "fecha_actualizacion": "12/12/2026 09:11",
-  "titular_semana": "Filtraciones clave de One UI 9.5, confirmación de 256GB en los S27 y objetivos agresivos para el Fold 9",
+  "fecha_actualizacion": "12/12/2026 16:55",
+  "titular_semana": "One UI 9.5 anticipa su propia 'Dynamic Island' y Samsung prepara el salto a baterías de silicio-carbono",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "El análisis en profundidad de One UI 9.5 beta ha dejado al descubierto la alternativa propia de Samsung a la Dynamic Island, además de nuevas animaciones más fluidas y cambios previstos en la interfaz de cámara para futuros dispositivos insignia.",
+      "resumen": "Las filtraciones del código de One UI 9.5 revelan importantes cambios visuales y funcionales, encabezados por la versión propia de Samsung de la 'Dynamic Island' y una notable renovación en la fluidez de sus animaciones.",
       "puntos_clave": [
-        "Extraído y ejecutado en un S26 Ultra el equivalente a la Dynamic Island integrado en el código de One UI 9.5.",
-        "Identificada una nueva animación de fusión de gotas de agua en el código de Samsung Quick Share.",
-        "Ajustes previstos en la aplicación de cámara de Galaxy S27 que replantean las opciones clásicas de zoom."
+        "Extraída y probada con éxito en One UI 9.5 una nueva interfaz de isla dinámica que debutará en las próximas generaciones Galaxy.",
+        "Descubierta una nueva animación de fusión de gotas líquidas en Quick Share dentro de la beta de One UI 9.5.",
+        "Ajustes en la interfaz de la aplicación de cámara que modificarán la disposición clásica de los niveles de zoom."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Se consolidan los planes de hardware para 2027: el Galaxy Z Fold 9 apostará por un chasis más delgado sin sacrificar batería, se desmiente el retroceso a los 128GB de almacenamiento base en la serie Galaxy S27 y emergen patentes de bisagras inteligentes asistidas por motor.",
+      "resumen": "Samsung reorienta su estrategia de hardware hacia baterías de silicio-carbono de mayor capacidad sin aumentar el grosor de sus dispositivos, desmintiendo además cualquier retroceso en las especificaciones base de almacenamiento.",
       "puntos_clave": [
-        "El Galaxy Z Fold 9 proyecta una batería de mayor capacidad en un diseño significativamente más fino.",
-        "Desmentido oficial del rumor de 128GB: la serie Galaxy S27 mantendrá los 256GB como configuración base.",
-        "Patente registrada de bisagra motorizada con imanes y sensores para apertura inteligente en plegables."
+        "Adopción de baterías de silicio-carbono para el Galaxy Z Fold 9 y futuros terminales para maximizar la autonomía en cuerpos más delgados.",
+        "Desmentido el rumor de una variante de 128 GB: la serie Galaxy S27 mantendrá los 256 GB como estándar base de producción.",
+        "Registro de una patente para bisagras motorizadas con micro-sensores diseñadas para facilitar la apertura asistida en plegables."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La conversación en redes se divide entre el debate por la pérdida de terreno frente a Huawei en el sector de wearables y las críticas a la aparente falta de diferenciación estética en las líneas de diseño filtradas frente a terminales de gama media.",
+      "resumen": "La conversación en redes y foros está marcada por la preocupación ante una brecha de seguridad corporativa y el debate sobre la competitividad de Samsung en el mercado de accesorios inteligentes.",
       "puntos_clave": [
-        "Inquietud en la comunidad ante la caída del 25.5% en envíos de wearables de Samsung mientras la competencia crece.",
-        "Comparaciones críticas en X señalando similitudes visuales entre el diseño filtrado del S27 Ultra y modelos de gama media actuales.",
-        "Resurgimiento del tono satírico habitual de Samsung hacia Apple en sus últimas campañas."
+        "Investigación en curso tras una filtración masiva de gigabytes de documentos internos de Samsung por el compromiso de un proveedor en la nube.",
+        "Debate entre usuarios sobre la caída interanual del 25.5% en envíos de wearables frente al fuerte avance de competidores directos."
       ]
     }
   ]
