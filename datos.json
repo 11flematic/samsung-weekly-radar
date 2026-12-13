@@ -1,32 +1,31 @@
 {
-  "fecha_actualizacion": "13/12/2026 09:33",
-  "titular_semana": "Samsung prepara el salto a baterías de silicio-carbono y filtra su versión de la 'Dynamic Island' en One UI",
+  "fecha_actualizacion": "13/12/2026 16:55",
+  "titular_semana": "Samsung prepara baterías de silicio-carbono, su propia 'Dynamic Island' y descarta recortes en el Galaxy S27",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Las novedades de software están marcadas por la extracción de código en One UI 9.5 que revela la versión propia de Samsung de la 'Dynamic Island', junto con rediseños visuales en aplicaciones nativas y nuevas capacidades impulsadas por IA.",
+      "resumen": "Samsung avanza en el desarrollo de One UI 9 y 9.5 con cambios funcionales clave, destacando la implementación de una interfaz interactiva similar a la Dynamic Island y la modernización estética de sus aplicaciones nativas.",
       "puntos_clave": [
-        "Descubierta y probada en One UI 9.5 una interfaz dinámica interactiva similar a la 'Dynamic Island' de cara a la serie Galaxy S27.",
-        "La app Reloj (v12.6.50.51) renueva su interfaz adoptando la barra de navegación inferior unificada de One UI.",
-        "La app My Collection (v1.0.00.62) anticipa carpetas privadas y guardado contextual con IA Select para One UI 9.",
-        "Comienza el despliegue de la actualización de noviembre para el Galaxy Watch 9 en Corea del Sur antes de su expansión global."
+        "Extraído y probado en vídeo el sistema estilo 'Dynamic Island' integrado en el código de One UI 9.5 para la serie S27.",
+        "La app Reloj de Samsung se actualiza (v12.6.50.51) con barra de navegación inferior adaptada al nuevo lenguaje de diseño.",
+        "La app My Collection (v1.0.00.62) suma soporte para gestos, notas de voz, AI Select y una carpeta privada de cara a One UI 9."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Samsung planea dar el salto a la tecnología de baterías de silicio-carbono para incrementar la capacidad sin aumentar el grosor de sus terminales, mientras se perfilan las especificaciones de almacenamiento y diseño para las generaciones futuras.",
+      "resumen": "La estrategia de hardware para 2027 prioriza la eficiencia energética mediante tecnología de silicio-carbono para lograr dispositivos más delgados con mayor capacidad, mientras se definen las especificaciones base del próximo buque insignia.",
       "puntos_clave": [
-        "Adopción inminente de baterías de silicio-carbono de alta densidad, clave para el diseño más delgado del futuro Galaxy Z Fold 9.",
-        "Desmentido el rumor del modelo de 128 GB para la serie Galaxy S27; se mantendrán los 256 GB como estándar base de almacenamiento.",
-        "Posible reestructuración de la interfaz de la app de cámara en el Galaxy S27 Ultra, descartando accesos directos de zoom habituales."
+        "El Galaxy Z Fold 9 y futuros modelos integrarán baterías de silicio-carbono para elevar la capacidad en perfiles más finos.",
+        "Desmentido el rumor de recortes: la serie Galaxy S27 mantendrá los 256 GB de almacenamiento base en producción en masa.",
+        "El Galaxy S27 Ultra estrenará 'Privacy Display 2.0', aumentando el brillo un 40% con el modo de privacidad activo."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La conversación de la comunidad y analistas se divide entre la preocupación por una brecha de seguridad interna y el debate sobre la competitividad de Samsung en el terreno de los smartwatches.",
+      "resumen": "Los usuarios y analistas centran su atención en una vulneración de seguridad corporativa y en la notable pérdida de terreno de Samsung en el segmento de relojes inteligentes frente a sus competidores.",
       "puntos_clave": [
-        "Preocupación por reportes de un ciberataque a un proveedor cloud externo que expuso miles de documentos internos de Samsung.",
-        "Debate encendido ante los últimos datos de mercado de wearables, que muestran una caída del 25,5% interanual en envíos para Samsung frente al auge de Huawei."
+        "Samsung investiga una filtración masiva tras el compromiso de un proveedor en la nube que expuso gigabytes de documentos internos.",
+        "Debate por la caída del 25,5% interanual en envíos de wearables de Samsung frente al liderazgo creciente de Huawei."
       ]
     }
   ]
