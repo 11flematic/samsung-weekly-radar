@@ -1,31 +1,33 @@
 {
-  "fecha_actualizacion": "14/12/2026 01:06",
-  "titular_semana": "Filtrada la versión de la 'Isla Dinámica' en One UI y Samsung proyecta el salto a baterías de silicio-carbono",
+  "fecha_actualizacion": "14/12/2026 10:15",
+  "titular_semana": "Samsung prepara el salto a baterías de silicio-carbono y revoluciona One UI 9.5 con su propia 'Dynamic Island'",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Las pruebas de One UI 9.5 han dejado al descubierto la respuesta de Samsung a la Isla Dinámica, mientras que aplicaciones esenciales del sistema reciben ajustes visuales y nuevas capacidades de organización con IA.",
+      "resumen": "Las filtraciones de One UI 9.5 revelan una profunda renovación visual encabezada por la implementación de una función similar a la Dynamic Island, extraída directamente del código y probada con éxito. Además, la capa prepara un rediseño de la interfaz de la app de cámara que simplificará los controles de zoom para las próximas generaciones.",
       "puntos_clave": [
-        "Filtrada y ejecutada en código de One UI 9.5 la alternativa de Samsung a la Isla Dinámica, orientada al debut de la serie Galaxy S27.",
-        "La aplicación Reloj (v12.6.50.51) estrena barra de navegación inferior adaptada a los estándares visuales de One UI.",
-        "La app My Collection añade carpeta privada y nuevos métodos de guardado mediante gestos y AI Select de cara a One UI 9."
+        "One UI 9.5 incluye una versión propia de la Dynamic Island adaptada para los Galaxy S27.",
+        "Se descubren más de 200 ajustes y funciones ocultas en las versiones preliminares del sistema.",
+        "Rediseño de la interfaz de cámara eliminando accesos directos tradicionales de zoom."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Samsung acelera el desarrollo de baterías de mayor densidad mediante tecnología de silicio-carbono para reducir el grosor de terminales como el Fold 9, mientras se confirma que la serie S27 no recortará su almacenamiento base.",
+      "resumen": "La adopción de tecnología de silicio-carbono permitirá baterías de mayor capacidad sin comprometer el grosor, beneficiando directamente al Galaxy Z Fold 9 y a la serie S27. En diseño, el Galaxy S27 Pro incrementará el grosor de su módulo de cámaras hasta los 4,26 mm, mientras que el S27 Ultra integrará una pantalla de privacidad un 40% más brillante.",
       "puntos_clave": [
-        "El Galaxy Z Fold 9 incorporará batería de silicio-carbono para ofrecer mayor capacidad en un cuerpo significativamente más delgado.",
-        "Desmentido el rumor de una versión de 128 GB para el Galaxy S27; la producción en masa mantendrá 256 GB como punto de partida.",
-        "Registrada una patente para plegables con bisagras motorizadas y sensores que detectan la intención de apertura del usuario."
+        "Transición a baterías de silicio-carbono para el Z Fold 9 y la serie Galaxy Ultra.",
+        "Filtrados los CAD del Galaxy S27 Pro con un módulo de cámaras que eleva el grosor total a 12,23 mm.",
+        "El Galaxy S27 Ultra estrenará Privacy Display 2.0 con un 40% más de brillo en modo privado.",
+        "Patente de bisagras motorizadas con sensores y micro-motores para futuros plegables."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios analizan con escepticismo la hoja de ruta de baterías de la marca a largo plazo, al tiempo que se sigue con inquietud una presunta brecha de seguridad que afectó a documentos internos de la compañía.",
+      "resumen": "Preocupación generalizada ante una presunta brecha de seguridad que habría expuesto gigabytes de documentación interna a través de un proveedor en la nube. Paralelamente, los usuarios debaten sobre el posible retroceso a 128GB de almacenamiento base en la línea S27 y critican el conservadurismo en los ritmos de crecimiento de las baterías.",
       "puntos_clave": [
-        "Reportada una investigación interna por filtración masiva de documentos corporativos tras un ataque a un proveedor de nube externo.",
-        "Debate entre la comunidad sobre el avance excesivamente conservador de Samsung en mAh, previendo que no superará los 6.000 mAh en la gama Ultra antes de 2028."
+        "Alerta por una filtración masiva de documentos internos corporativos vinculada a un proveedor cloud.",
+        "Descontento ante los rumores que sitúan nuevamente los 128GB como opción de entrada en los Galaxy S27.",
+        "Escepticismo sobre la velocidad de adopción de capacidades de batería superiores a 6.000 mAh."
       ]
     }
   ]
