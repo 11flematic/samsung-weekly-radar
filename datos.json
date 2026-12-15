@@ -1,34 +1,32 @@
 {
-  "fecha_actualizacion": "15/12/2026 09:48",
-  "titular_semana": "Samsung acelera la tecnología de silicio-carbono, avanza con One UI 9.5 y perfila la serie Galaxy S27",
+  "fecha_actualizacion": "15/12/2026 17:12",
+  "titular_semana": "Baterías de silicio-carbono para futuros Galaxy, novedades de One UI 9.5 y registro global de 'Z Flex'",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Semana activa en software con la llegada de One UI 9.5 Beta 3 para la serie Galaxy S26 y la distribución estable de Wear OS 7 en el Galaxy Watch 7. Paralelamente, se reporta que Samsung ha puesto en pausa el cobro por funciones avanzadas de Galaxy AI.",
+      "resumen": "El ecosistema de software destaca por el análisis exhaustivo de One UI 9.5 y los cambios proyectados en la interfaz de usuario de cámara para los próximos lanzamientos.",
       "puntos_clave": [
-        "Despliegue de One UI 9.5 Beta 3 para la serie Galaxy S26.",
-        "Galaxy Watch 7 comienza a recibir la actualización estable a Wear OS 7.",
-        "Samsung congela provisionalmente los planes de lanzar su suscripción 'Galaxy AI Premium' de 4,99 $."
+        "One UI 9.5 es destacado por la comunidad técnica tras documentarse más de 200 novedades funcionales, ajustes ocultos y optimizaciones internas.",
+        "Filtraciones indican que la app de cámara de One UI prepara un rediseño que suprimiría accesos directos clásicos de zoom en la futura serie Galaxy S27."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Los futuros dispositivos Galaxy apuntan a mejoras estructurales clave: baterías de silicio-carbono para ganar capacidad en formatos más delgados como el Galaxy Z Fold 9, avances en pantallas de privacidad para el S27 Ultra y el registro internacional de la marca 'Z Flex'.",
+      "resumen": "Se intensifican los datos técnicos sobre la transición a baterías de silicio-carbono, el registro de nuevas líneas plegables y las especificaciones clave de la familia Galaxy S27.",
       "puntos_clave": [
-        "Integración de baterías de silicio-carbono para ofrecer mayor densidad energética en el Galaxy Z Fold 9 y futuros buques insignia.",
-        "Galaxy S27 Ultra: filtrada la tecnología 'Privacy Display 2.0' con un 40% más de brillo en modo privado y posibles cambios en la interfaz de zoom.",
-        "Rumores señalan el regreso de una versión de 128 GB para la serie base Galaxy S27.",
-        "Expansión global de la marca 'Z Flex' y patentes de bisagras motorizadas para nuevos formatos plegables.",
-        "Certificación FCC para la Galaxy Tab Active 6 con batería extraíble."
+        "Samsung prepara la adopción de tecnología de batería de silicio-carbono, lo que permitirá mayor autonomía en chasis más delgados, iniciando con el Galaxy Z Fold 9.",
+        "Registro global acelerado de la marca comercial 'Z Flex' en la UE, Reino Unido y Australia, junto al registro de una patente de bisagra motorizada con sensores inteligentes.",
+        "El Galaxy S27 Ultra incorporará la tecnología 'Privacy Display 2.0', incrementando el brillo un 40% al activar el modo de privacidad.",
+        "Filtraciones sobre el Galaxy S27 señalan el posible regreso del escalón base de 128 GB de almacenamiento y confirman un módulo de cámara con rebaje estilizado en lugar de diseño tipo píldora."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios analizan a fondo las novedades de One UI 9.5 con gran entusiasmo, debaten sobre la tradicional cautela de Samsung al aumentar el amperaje en los Ultra y siguen con preocupación los reportes sobre una brecha de seguridad en servidores de la compañía.",
+      "resumen": "Los usuarios debaten el ritmo conservador de Samsung en el aumento de mAh pese al silicio-carbono, mientras el mercado de segunda mano y liquidación de la generación S26 se dispara.",
       "puntos_clave": [
-        "Entusiasmo entre 'power users' por la profundidad y optimización de las más de 200 novedades halladas en One UI 9.5.",
-        "Escepticismo y debate técnico sobre el ritmo de crecimiento de las baterías en la gama Ultra pese al salto al silicio-carbono.",
-        "Preocupación en foros y redes tras reportarse un ciberataque a un proveedor cloud con filtración de documentos internos de Samsung."
+        "Escepticismo en foros y X ante la progresión de batería en la serie Ultra, proyectando que solo alcanzará 5.700 mAh en 2027 y 6.500 mAh hacia 2029.",
+        "Descontento preventivo por los reportes que sitúan a modelos base de la próxima generación en 128 GB de capacidad.",
+        "Interés elevado en compras de oportunidad ante mínimos históricos de precio para el Galaxy S26+, Galaxy S26 Ultra reacondicionado y Galaxy Watch 8."
       ]
     }
   ]
