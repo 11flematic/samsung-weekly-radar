@@ -1,32 +1,31 @@
 {
-  "fecha_actualizacion": "15/12/2026 17:12",
-  "titular_semana": "Baterías de silicio-carbono para futuros Galaxy, novedades de One UI 9.5 y registro global de 'Z Flex'",
+  "fecha_actualizacion": "16/12/2026 00:53",
+  "titular_semana": "Samsung prepara el salto a baterías de silicio-carbono y surgen las primeras claves de One UI 9.5 y la serie Galaxy S27",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "El ecosistema de software destaca por el análisis exhaustivo de One UI 9.5 y los cambios proyectados en la interfaz de usuario de cámara para los próximos lanzamientos.",
+      "resumen": "Se han desvelado importantes novedades en torno a One UI 9.5, centradas en herramientas multimedia avanzadas y una profunda optimización de funciones internas del sistema.",
       "puntos_clave": [
-        "One UI 9.5 es destacado por la comunidad técnica tras documentarse más de 200 novedades funcionales, ajustes ocultos y optimizaciones internas.",
-        "Filtraciones indican que la app de cámara de One UI prepara un rediseño que suprimiría accesos directos clásicos de zoom en la futura serie Galaxy S27."
+        "Filtrados nuevos filtros cinemáticos para el modo Vídeo Retrato en dispositivos Galaxy compatibles con One UI 9.5.",
+        "Análisis de firmware en desarrollo revelan más de 200 ajustes, funciones ocultas y mejoras de rendimiento previstas para el despliegue."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Se intensifican los datos técnicos sobre la transición a baterías de silicio-carbono, el registro de nuevas líneas plegables y las especificaciones clave de la familia Galaxy S27.",
+      "resumen": "La transición a baterías de silicio-carbono marcará los próximos plegables como el Galaxy Z Fold 9, mientras se intensifican las patentes de hardware y los detalles de diseño de la futura serie Galaxy S27.",
       "puntos_clave": [
-        "Samsung prepara la adopción de tecnología de batería de silicio-carbono, lo que permitirá mayor autonomía en chasis más delgados, iniciando con el Galaxy Z Fold 9.",
-        "Registro global acelerado de la marca comercial 'Z Flex' en la UE, Reino Unido y Australia, junto al registro de una patente de bisagra motorizada con sensores inteligentes.",
-        "El Galaxy S27 Ultra incorporará la tecnología 'Privacy Display 2.0', incrementando el brillo un 40% al activar el modo de privacidad.",
-        "Filtraciones sobre el Galaxy S27 señalan el posible regreso del escalón base de 128 GB de almacenamiento y confirman un módulo de cámara con rebaje estilizado en lugar de diseño tipo píldora."
+        "Adopción de baterías de silicio-carbono para lograr mayor capacidad en diseños más delgados, comenzando por el Galaxy Z Fold 9.",
+        "Registro global de la marca 'Z Flex' y patentes de una bisagra motorizada con sensores para futuros terminales plegables.",
+        "Filtraciones del Galaxy S27 Ultra adelantan una pantalla 'Privacy Display 2.0' un 40% más brillante y cambios en los controles de zoom de la cámara.",
+        "Modelos CAD del S27 Pro señalan un módulo de cámara prominente de 4.26 mm y se rumorea la posible reintroducción del escalón base de 128 GB."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios debaten el ritmo conservador de Samsung en el aumento de mAh pese al silicio-carbono, mientras el mercado de segunda mano y liquidación de la generación S26 se dispara.",
+      "resumen": "Los usuarios debaten con cautela la evolución conservadora de la batería en la gama alta y aprovechan un fuerte ciclo de descuentos en la actual generación S26 y wearables.",
       "puntos_clave": [
-        "Escepticismo en foros y X ante la progresión de batería en la serie Ultra, proyectando que solo alcanzará 5.700 mAh en 2027 y 6.500 mAh hacia 2029.",
-        "Descontento preventivo por los reportes que sitúan a modelos base de la próxima generación en 128 GB de capacidad.",
-        "Interés elevado en compras de oportunidad ante mínimos históricos de precio para el Galaxy S26+, Galaxy S26 Ultra reacondicionado y Galaxy Watch 8."
+        "Escepticismo entre entusiastas por el ritmo pausado de crecimiento de mAh estimado hasta 2029 frente a competidores directos.",
+        "Gran acogida a las ofertas y caídas de precio notables en el Galaxy S26+, el S26 Ultra y el Galaxy Watch 8."
       ]
     }
   ]
