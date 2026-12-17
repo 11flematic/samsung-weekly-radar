@@ -1,32 +1,33 @@
 {
-  "fecha_actualizacion": "17/12/2026 08:39",
-  "titular_semana": "Avances en baterías de silicio-carbono y despliegue de One UI 9.5",
+  "fecha_actualizacion": "17/12/2026 16:29",
+  "titular_semana": "Samsung acelera el desarrollo de baterías de silicio-carbono y arranca las pruebas de One UI 9.5",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung intensifica las pruebas de software con el desarrollo activo de One UI 9.5, preparando despliegues para las series Galaxy S24 y S26.",
+      "resumen": "Se detectan los primeros indicios de One UI 9.5 en servidores internos de prueba para la serie Galaxy S24, mientras se anticipan ajustes en la interfaz de cámara para futuros buques insignia.",
       "puntos_clave": [
-        "Pruebas de compilación de One UI 9.5 iniciadas para Galaxy S24.",
-        "Beta 3 de One UI 9.5 próxima para la serie Galaxy S26."
+        "Inicia la fase de pruebas internas de One UI 9.5 (compilación S928BXXU6FZLE) para la serie Galaxy S24.",
+        "Filtraciones indican que la app de cámara de la serie Galaxy S27 rediseñará su interfaz eliminando accesos directos tradicionales de zoom."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Se consolidan planes para integrar baterías de silicio-carbono y memorias UFS 5.0, mientras surgen nuevos detalles sobre el futuro plegable y la serie S27.",
+      "resumen": "Samsung prepara una renovación sustancial en baterías y factores de forma plegables, impulsada por tecnología de silicio-carbono y la expansión de nuevas marcas registradas.",
       "puntos_clave": [
-        "Adopción de baterías de mayor densidad (silicio-carbono) y memorias UFS 5.0 con mejoras del 40% en eficiencia.",
-        "Galaxy Z Fold 9 priorizará un diseño más delgado con batería ampliada; registro global de la marca 'Z Flex'.",
-        "Retorno a la configuración base de 128GB en la serie Galaxy S27.",
-        "Descarte del diseño 'Z-Fold' para el TriFold 2 en favor de una pantalla más ancha."
+        "Adopción de baterías de silicio-carbono para ofrecer mayor capacidad en perfiles más delgados, comenzando por el Galaxy Z Fold 9.",
+        "Desarrollo activo del Galaxy Z TriFold 2 con pantalla desplegada más ancha, baja y de mayor diagonal.",
+        "Registro global de la marca comercial 'Z Flex' en la Unión Europea, Reino Unido y Australia.",
+        "El procesador Snapdragon 8 Elite Extreme Gen 6 para la serie Galaxy S27 alcanzará frecuencias de hasta 5.1 GHz en su núcleo principal.",
+        "Presentación técnica de UFS 5.0 con lecturas de hasta 10,800 MB/s y 40% mayor eficiencia energética."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los usuarios destacan el rendimiento de hardware reciente y reaccionan a los cambios de diseño y funciones del ecosistema.",
+      "resumen": "Los usuarios reportan fallos críticos en la tienda de aplicaciones de Google y debaten el ritmo conservador de carga y batería de la marca frente a avances de IA local.",
       "puntos_clave": [
-        "Valoración positiva de la calidad de audio en los nuevos Galaxy Buds On.",
-        "Interés en el mercado de segunda mano ante la caída de precios del S26+ y S26 Ultra.",
-        "Debate sobre la hoja de ruta de la capacidad de baterías en los modelos Ultra hasta 2029."
+        "Cierres forzados y bloqueos en terminales Galaxy al intentar instalar o actualizar apps desde Google Play Store.",
+        "Demostración comunitaria de modelos IA avanzados ejecutados de forma local en el Galaxy Z Fold8 con latencia ultrabaja.",
+        "Recepción favorable en reseñas especializadas del sonido abierto en los nuevos Galaxy Buds On."
       ]
     }
   ]
