@@ -1,33 +1,33 @@
 {
-  "fecha_actualizacion": "16/12/2026 16:24",
-  "titular_semana": "Samsung avanza con One UI 9.5 Beta 3 mientras planifica el salto a baterías de silicio-carbono y UFS 5.0",
+  "fecha_actualizacion": "17/12/2026 00:33",
+  "titular_semana": "Samsung avanza con One UI 9.5 Beta 3, memorias UFS 5.0 y la transición a baterías de silicio-carbono",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung acelera el soporte de software con el despliegue del parche de seguridad de diciembre de 2026 en sus gamas plegable y de tabletas, a la vez que afina el rendimiento con la nueva entrega beta de su capa de personalización.",
+      "resumen": "Samsung prepara la liberación inmediata de One UI 9.5 Beta 3 para la familia Galaxy S26, al tiempo que se refuerza la convergencia con Windows mediante nuevas funciones de pantalla y productividad multidispositivo.",
       "puntos_clave": [
-        "Lanzamiento inminente de One UI 9.5 Beta 3 para la serie Galaxy S26, enfocada en eliminar tirones y caídas de frames en la interfaz.",
-        "Parche de seguridad de diciembre de 2026 liberado para Galaxy Z Fold 7, Z Flip 7, Tab S9 y Tab S12.",
-        "Actualización de seguridad de noviembre distribuida para el Galaxy Watch Ultra 2."
+        "Despliegue inminente de One UI 9.5 Beta 3 para los Galaxy S26 comenzando en regiones clave como India.",
+        "Integración de 'Enlace a Windows' para convertir el móvil Galaxy en monitor secundario del PC y reanudar tareas abiertas entre dispositivos.",
+        "Soporte en desarrollo para modificar el fondo de escritorio del PC directamente desde el teléfono."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Se revelan importantes avances en tecnología de componentes clave como memorias UFS 5.0 y baterías de silicio-carbono, junto a registros de marcas comerciales y primeros esquemas de diseño de la serie Galaxy S27 y Z Fold 9.",
+      "resumen": "Se revelan las especificaciones de las memorias UFS 5.0, el uso de silicio-carbono en futuros plegables como el Galaxy Z Fold 9 y los primeros detalles de diseño y almacenamiento para la serie Galaxy S27.",
       "puntos_clave": [
-        "Presentación de la memoria Samsung UFS 5.0 con velocidades de lectura de 10.800 MB/s y 40% de mejora en eficiencia energética.",
-        "El Galaxy Z Fold 9 estrenará batería de silicio-carbono para ganar capacidad reduciendo el grosor general del dispositivo.",
-        "Registro global de la marca 'Z Flex' en la UE, Reino Unido y Australia, anticipando nuevos formatos plegables.",
-        "Filtraciones del Galaxy S27 sugieren la vuelta al escalón base de 128 GB y un módulo de cámara de 4,26 mm de saliente en el modelo S27 Pro."
+        "Samsung detalla UFS 5.0 con lecturas secuenciales de hasta 10.800 MB/s, escrituras de 9.500 MB/s y una mejora del 40% en eficiencia.",
+        "Adopción de baterías de silicio-carbono para lograr un Galaxy Z Fold 9 más delgado con mayor capacidad.",
+        "Expansión global del registro de marca 'Z Flex' en la Unión Europea, Reino Unido y Australia.",
+        "Filtraciones del Galaxy S27 Pro señalan un módulo de cámara de 4,26 mm de grosor y el posible regreso a los 128 GB de almacenamiento base."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La comunidad de usuarios y analistas debate la postura conservadora de la marca con las densidades energéticas, mientras la serie S26 entra en su mejor momento de relación calidad-precio.",
+      "resumen": "La comunidad critica la cautela técnica de Samsung respecto al crecimiento de las baterías frente a la competencia y cuestiona posibles recortes de hardware, aunque aplaude novedades en accesorios.",
       "puntos_clave": [
-        "Críticas y debate técnico en redes por la lenta adopción de capacidades mayores (tope proyectado de 6.500 mAh hacia 2029) debido a la baja proporción de silicio en el ánodo.",
-        "Discrepancias entre filtradores sobre los esquemas CAD y el diseño final del módulo de cámara del futuro S27 Pro.",
-        "Recepción muy positiva en análisis a la calidad de audio de los auriculares abiertos Galaxy Buds On y fuerte movimiento de compras para la serie Galaxy S26 con descuentos clave."
+        "Descontento y debate por el conservadurismo en la densidad energética de baterías (proyección de 5.700 mAh para la serie Ultra de 2027).",
+        "Rechazo generalizado al rumor sobre reintroducir modelos base de 128 GB en la gama alta Galaxy S27.",
+        "Sorpresa positiva en análisis de usuarios ante el rendimiento acústico de los auriculares abiertos Galaxy Buds On."
       ]
     }
   ]
