@@ -1,32 +1,31 @@
 {
-  "fecha_actualizacion": "18/12/2026 03:30",
-  "titular_semana": "Samsung acelera el salto a baterías de silicio-carbono, protege la marca 'Z Flex' e inicia pruebas de One UI 9.5",
+  "fecha_actualizacion": "18/12/2026 14:34",
+  "titular_semana": "Filtraciones clave del Galaxy S27 y la adopción de baterías de silicio-carbono marcan la pauta en Samsung",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung ha comenzado el testeo interno de One UI 9.5 en servidores para la serie Galaxy S24. Al mismo tiempo, refuerza la fiabilidad médica de su ecosistema tras validarse la precisión clínica de sus algoritmos de salud para wearables.",
+      "resumen": "Samsung ha comenzado las primeras pruebas internas de One UI 9.5 en la serie Galaxy S24, revelando el avance del ciclo de software. Paralelamente, se vislumbran ajustes en la interfaz de la aplicación de cámara para futuras generaciones, que simplificarán los controles clásicos de zoom.",
       "puntos_clave": [
-        "Primeras compilaciones internas de One UI 9.5 detectadas en servidores de prueba para la familia Galaxy S24.",
-        "Un estudio clínico valida que el Galaxy Watch detectó el 94% de casos moderados a graves de apnea del sueño.",
-        "Incentivos directos en Samsung Wallet para fomentar el uso de pagos móviles en mercados clave."
+        "Localizada en servidores internos la primera compilación de One UI 9.5 para la familia Galaxy S24.",
+        "Cambios en la interfaz de la app de cámara en desarrollo para prescindir de accesos de zoom redundantes en futuros gama alta."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "La hoja de ruta de hardware apunta a una evolución sustancial en densidad energética gracias a baterías de silicio-carbono, nuevos formatos plegables y un importante salto en memoria y procesamiento para futuras generaciones.",
+      "resumen": "Filtraciones sobre la serie Galaxy S27 apuntan a una estrategia conservadora: mantendrá memorias previas sin saltar a LPDDR6 ni UFS 5.0 y reintroducirá una variante base de 128 GB, aunque compensará con un procesador Snapdragon personalizado a 5,1 GHz. En plegables, la integración de baterías de silicio-carbono permitirá al Z Fold 9 aumentar autonomía reduciendo grosor, mientras Samsung registra globalmente la marca 'Z Flex' y avanza en el Z TriFold 2.",
       "puntos_clave": [
-        "Samsung prepara baterías de silicio-carbono que permitirán mayor autonomía y menor grosor en el Galaxy Z Fold 9.",
-        "Registro internacional masivo de la marca 'Z Flex' y reportes sobre el desarrollo del Galaxy Z TriFold 2 con formato más ancho.",
-        "Se filtran detalles del chip Snapdragon a 5.1 GHz para la serie Galaxy S27 y especificaciones de UFS 5.0 con 40% más de eficiencia energética."
+        "El Galaxy S27 no adoptará LPDDR6 ni UFS 5.0 y reincorporará la opción de 128 GB de entrada.",
+        "Snapdragon 8 Elite Extreme Gen 6 for Galaxy alcanzará una frecuencia pico de 5,1 GHz.",
+        "Tecnología de batería de silicio-carbono en camino para el Z Fold 9 y desarrollo confirmado del Galaxy Z TriFold 2.",
+        "Registro mundial de la marca 'Z Flex' y planes para gafas inteligentes Android XR con pantalla fijados para finales de 2027."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La comunidad técnica debate la necesidad de que Samsung potencie la IA en local tras hitos independientes en plegables, mientras proliferan dudas sobre recortes de especificaciones base en futuros buques insignia.",
+      "resumen": "El ecosistema muestra entusiasmo por el desempeño sonoro de los auriculares abiertos Galaxy Buds On, mientras que en foros y redes los usuarios exigen a Samsung mayor celeridad en funciones de IA 'on-device' tras demostrarse la viabilidad de modelos avanzados ejecutados localmente en dispositivos plegables.",
       "puntos_clave": [
-        "Desarrolladores logran ejecutar modelos complejos de IA de forma 100% local en hardware Galaxy, reclamando a Samsung funciones nativas equivalentes.",
-        "División de opiniones ante filtraciones que sugieren el retorno de los 128 GB de almacenamiento base en la línea Galaxy S27.",
-        "Valoraciones positivas por la calidad de sonido de los Galaxy Buds On dentro del segmento open-ear y fuerte interés por descuentos en la serie Galaxy S26."
+        "Recepción muy positiva de los Galaxy Buds On, superando las expectativas habituales del formato open-ear.",
+        "La comunidad presiona por mayor ambición en IA local tras lograrse la ejecución de modelos avanzados en tiempo real sobre un Galaxy Z Fold 8."
       ]
     }
   ]
