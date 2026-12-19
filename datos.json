@@ -1,31 +1,32 @@
 {
-  "fecha_actualizacion": "18/12/2026 20:15",
-  "titular_semana": "Filtraciones clave de la serie Galaxy S27, avance de baterías de silicio-carbono y primeras pruebas de One UI 9.5",
+  "fecha_actualizacion": "19/12/2026 03:26",
+  "titular_semana": "Filtraciones clave del Galaxy S27, baterías de silicio-carbono y el futuro del catálogo plegable",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung ha comenzado formalmente los despliegues de prueba internos para la próxima iteración de su capa de personalización, enfocándose en optimizaciones de software para buques insignia previos y ajustes de interfaz.",
+      "resumen": "Samsung refuerza las políticas de seguridad en su plataforma móvil con advertencias explícitas en Galaxy Store para apps procedentes de desarrolladores no verificados. Asimismo, se anticipan rediseños en la interfaz de la cámara de One UI orientados a simplificar y alterar los controles habituales de zoom.",
       "puntos_clave": [
-        "Aparece en servidores de prueba la primera compilación interna de One UI 9.5 (S928BXXU6FZLE) para la serie Galaxy S24.",
-        "Se anticipa un rediseño en la aplicación de cámara de One UI para simplificar y reorganizar los controles y accesos directos de zoom."
+        "Galaxy Store integrará avisos preventivos antes de instalar software de desarrolladores sin verificar.",
+        "Ajustes en la interfaz nativa de cámara para futuras versiones de One UI, modificando los accesos directos al teleobjetivo."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "Se revelan importantes detalles técnicos sobre los próximos Galaxy S27 y la línea de plegables, destacando avances notables en autonomía mediante nuevas tecnologías de batería, frente a decisiones conservadoras en memorias.",
+      "resumen": "La serie Galaxy S27 protagoniza la semana: contará con un procesador Snapdragon personalizado a 5,1 GHz, pero no daría el salto a LPDDR6 ni UFS 5.0, contemplando además el regreso de una versión base de 128 GB. En paralelo, Samsung prepara baterías de silicio-carbono para estilizar el Z Fold 9, registra internacionalmente la marca 'Z Flex' y avanza en el diseño del Galaxy Z TriFold 2.",
       "puntos_clave": [
-        "La serie Galaxy S27 montará el chip Snapdragon 8 Elite Extreme Gen 6 (hasta 5.1 GHz), pero prescindiría de LPDDR6 y UFS 5.0, manteniendo los estándares de memoria de la generación previa.",
-        "Rumores apuntan al posible regreso de versiones base de 128 GB de almacenamiento para el Galaxy S27.",
-        "Samsung prepara el salto a baterías de silicio-carbono de mayor densidad energética, permitiendo al Galaxy Z Fold 9 ganar capacidad reduciendo su grosor.",
-        "Filtrado el desarrollo del Galaxy Z TriFold 2 con formato más ancho y mayor diagonal, respaldado por el registro global de la marca 'Z Flex'."
+        "El Galaxy S27 integrará Snapdragon 8 Elite Extreme 'for Galaxy' a 5,1 GHz, pero conservará los estándares de memoria y almacenamiento de la generación previa.",
+        "Fugas apuntan al retorno de la variante de 128 GB en el modelo estándar de la línea S27.",
+        "Implementación de baterías de silicio-carbono para lograr mayor autonomía en chasis más delgados para el Z Fold 9.",
+        "Registro global de la marca 'Z Flex' y desarrollo en marcha del Galaxy Z TriFold 2 con formato de pantalla más ancho."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "Los entusiastas y desarrolladores suplen omisiones oficiales de software y demuestran el potencial del procesamiento local en los plegables más recientes de la marca.",
+      "resumen": "La comunidad técnica presiona a Samsung para acelerar el despliegue de IA local tras demostrarse la ejecución fluida de modelos avanzados en dispositivos Fold existentes. Paralelamente, los entusiastas expresan descontento ante el posible estancamiento de memorias y almacenamiento en la gama insignia de 2027.",
       "puntos_clave": [
-        "La comunidad desarrolla una herramienta externa para restablecer la funcionalidad del Modo Flex en el Galaxy Z Fold 8.",
-        "Usuarios logran ejecutar con éxito modelos avanzados de IA completamente on-device en el Galaxy Z Fold 8 con tiempos de respuesta instantáneos, demandando a Samsung mayor protagonismo en funciones locales."
+        "Demostración comunitaria de IA conversacional ejecutada 100% en local en un Galaxy Z Fold abre el debate sobre la falta de funciones nativas similares por parte de Samsung.",
+        "Rechazo generalizado en foros ante los rumores de un Galaxy S27 con 128 GB y sin tecnologías LPDDR6/UFS 5.0.",
+        "Buenas valoraciones de usuarios hacia el rendimiento acústico de los Galaxy Buds On dentro del formato de oído abierto."
       ]
     }
   ]
