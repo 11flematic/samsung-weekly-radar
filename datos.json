@@ -1,32 +1,31 @@
 {
-  "fecha_actualizacion": "19/12/2026 03:26",
-  "titular_semana": "Filtraciones clave del Galaxy S27, baterías de silicio-carbono y el futuro del catálogo plegable",
+  "fecha_actualizacion": "19/12/2026 13:45",
+  "titular_semana": "Baterías de silicio-carbono en camino, registro global de 'Z Flex' y primeros detalles clave de la serie Galaxy S27",
   "bloques": [
     {
       "categoria": "One UI y Actualizaciones",
-      "resumen": "Samsung refuerza las políticas de seguridad en su plataforma móvil con advertencias explícitas en Galaxy Store para apps procedentes de desarrolladores no verificados. Asimismo, se anticipan rediseños en la interfaz de la cámara de One UI orientados a simplificar y alterar los controles habituales de zoom.",
+      "resumen": "Samsung refuerza las políticas de seguridad en su plataforma e introduce ajustes preventivos en su software. Destaca la inclusión de advertencias más severas en la Galaxy Store frente a desarrolladores no verificados y modificaciones en desarrollo para la interfaz de cámara en futuras versiones de One UI.",
       "puntos_clave": [
-        "Galaxy Store integrará avisos preventivos antes de instalar software de desarrolladores sin verificar.",
-        "Ajustes en la interfaz nativa de cámara para futuras versiones de One UI, modificando los accesos directos al teleobjetivo."
+        "Galaxy Store añadirá advertencias explícitas al intentar instalar aplicaciones de desarrolladores no verificados.",
+        "Ajustes en la interfaz de la cámara de One UI para simplificar y reorganizar los accesos directos de zoom."
       ]
     },
     {
       "categoria": "Filtraciones y Hardware",
-      "resumen": "La serie Galaxy S27 protagoniza la semana: contará con un procesador Snapdragon personalizado a 5,1 GHz, pero no daría el salto a LPDDR6 ni UFS 5.0, contemplando además el regreso de una versión base de 128 GB. En paralelo, Samsung prepara baterías de silicio-carbono para estilizar el Z Fold 9, registra internacionalmente la marca 'Z Flex' y avanza en el diseño del Galaxy Z TriFold 2.",
+      "resumen": "Semana cargada de detalles técnicos: Samsung planea integrar tecnología de batería de silicio-carbono para aumentar capacidades sin engrosar dispositivos, impactando directamente en el Galaxy Z Fold 9. En cuanto a la serie Galaxy S27, montará un Snapdragon personalizado a 5.1 GHz, aunque las filtraciones apuntan a recortes conservadores en memoria RAM y almacenamiento, además de registrarse globalmente la marca 'Z Flex'.",
       "puntos_clave": [
-        "El Galaxy S27 integrará Snapdragon 8 Elite Extreme 'for Galaxy' a 5,1 GHz, pero conservará los estándares de memoria y almacenamiento de la generación previa.",
-        "Fugas apuntan al retorno de la variante de 128 GB en el modelo estándar de la línea S27.",
-        "Implementación de baterías de silicio-carbono para lograr mayor autonomía en chasis más delgados para el Z Fold 9.",
-        "Registro global de la marca 'Z Flex' y desarrollo en marcha del Galaxy Z TriFold 2 con formato de pantalla más ancho."
+        "Adopción de baterías de silicio-carbono para ofrecer mayor capacidad en diseños más delgados (Galaxy Z Fold 9).",
+        "El procesador 'Snapdragon 8 Elite Extreme Gen 6 for Galaxy' alcanzará frecuencias pico de 5.1 GHz en la serie S27.",
+        "Filtraciones indican que los Galaxy S27 no darían el salto a LPDDR6 ni UFS 5.0, manteniendo los estándares actuales.",
+        "Samsung registra internacionalmente la marca 'Z Flex' y avanza en el desarrollo del Galaxy Z TriFold 2."
       ]
     },
     {
       "categoria": "Pulso de la Comunidad",
-      "resumen": "La comunidad técnica presiona a Samsung para acelerar el despliegue de IA local tras demostrarse la ejecución fluida de modelos avanzados en dispositivos Fold existentes. Paralelamente, los entusiastas expresan descontento ante el posible estancamiento de memorias y almacenamiento en la gama insignia de 2027.",
+      "resumen": "Los usuarios en foros y redes debaten intensamente sobre el estancamiento de especificaciones base frente a la innovación real. Existe malestar ante la posible vuelta a los 128 GB de almacenamiento base en la gama alta, mientras que desarrolladores independientes demuestran el potencial desaprovechado del hardware Galaxy ejecutando IA local de respuesta instantánea.",
       "puntos_clave": [
-        "Demostración comunitaria de IA conversacional ejecutada 100% en local en un Galaxy Z Fold abre el debate sobre la falta de funciones nativas similares por parte de Samsung.",
-        "Rechazo generalizado en foros ante los rumores de un Galaxy S27 con 128 GB y sin tecnologías LPDDR6/UFS 5.0.",
-        "Buenas valoraciones de usuarios hacia el rendimiento acústico de los Galaxy Buds On dentro del formato de oído abierto."
+        "Fuerte escepticismo y críticas ante la posibilidad de que el Galaxy S27 vuelva a ofrecer una variante base de 128 GB.",
+        "Desarrolladores logran ejecutar modelos avanzados de IA 100% on-device en dispositivos plegables Galaxy, exigiendo a Samsung mayor audacia en software."
       ]
     }
   ]
